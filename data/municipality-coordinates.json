@@ -1,0 +1,945 @@
+{
+  "Ajdovščina": {
+    "count": 4,
+    "displayName": "Ajdovščina, Slovenija",
+    "lat": 45.9121959,
+    "lon": 13.8760092,
+    "originalNames": [
+      "Ajdovščina"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Apače": {
+    "count": 1,
+    "displayName": "Apače, 9253, Slovenija",
+    "lat": 46.6972894,
+    "lon": 15.9096217,
+    "originalNames": [
+      "Apače"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Benedikt": {
+    "count": 1,
+    "displayName": "Benedikt, 2234, Slovenija",
+    "lat": 46.6141674,
+    "lon": 15.8820496,
+    "originalNames": [
+      "Benedikt"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Bled": {
+    "count": 1,
+    "displayName": "Bled, 4260, Slovenija",
+    "lat": 46.3684202,
+    "lon": 14.1100595,
+    "originalNames": [
+      "Bled"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Bohinj": {
+    "count": 1,
+    "displayName": "Bohinj, Slovenija",
+    "lat": 46.3020337,
+    "lon": 13.9090155,
+    "originalNames": [
+      "Bohinj"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Borovnica": {
+    "count": 1,
+    "displayName": "Borovnica, Upravna Enota Vrhnika, 1353, Slovenija",
+    "lat": 45.9113562,
+    "lon": 14.3831614,
+    "originalNames": [
+      "Borovnica"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Braslovče": {
+    "count": 1,
+    "displayName": "Braslovče, Slovenija",
+    "lat": 46.2803844,
+    "lon": 15.0176197,
+    "originalNames": [
+      "Braslovče"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Brezovica": {
+    "count": 3,
+    "displayName": "Brezovica, Upravna Enota Ljubljana, Slovenija",
+    "lat": 45.9480324,
+    "lon": 14.4180336,
+    "originalNames": [
+      "Brezovica"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Brežice": {
+    "count": 4,
+    "displayName": "Brežice, Slovenija",
+    "lat": 45.93761,
+    "lon": 15.6329259,
+    "originalNames": [
+      "Brežice"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Cankova": {
+    "count": 1,
+    "displayName": "Cankova, 9261, Slovenija",
+    "lat": 46.7184838,
+    "lon": 16.018699,
+    "originalNames": [
+      "Cankova"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Celje": {
+    "count": 8,
+    "displayName": "Celje, 3000, Slovenija",
+    "lat": 46.2293889,
+    "lon": 15.2616828,
+    "originalNames": [
+      "Celje"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Cerknica": {
+    "count": 1,
+    "displayName": "Cerknica, Slovenija",
+    "lat": 45.7982741,
+    "lon": 14.3447917,
+    "originalNames": [
+      "Cerknica"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Domžale": {
+    "count": 5,
+    "displayName": "Domžale, Upravna Enota Domžale, 1230, Slovenija",
+    "lat": 46.1394296,
+    "lon": 14.5944553,
+    "originalNames": [
+      "Domžale"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Gorenja vas - Poljane": {
+    "count": 3,
+    "displayName": "Gorenja vas-Poljane, Slovenija",
+    "lat": 46.1087374,
+    "lon": 14.1268461,
+    "originalNames": [
+      "Gorenja vas",
+      "Gorenja vas - Poljane"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Gorišnica": {
+    "count": 2,
+    "displayName": "Gorišnica, 2272, Slovenija",
+    "lat": 46.4120335,
+    "lon": 16.0133821,
+    "originalNames": [
+      "Gorišnica"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Gornja Radgona": {
+    "count": 1,
+    "displayName": "Gornja Radgona, Slovenija",
+    "lat": 46.6361208,
+    "lon": 15.9666848,
+    "originalNames": [
+      "Gornja Radgona"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Gradac": {
+    "count": 1,
+    "displayName": "Gradac, Metlika, 8332, Slovenija",
+    "lat": 45.6143709,
+    "lon": 15.2447945,
+    "originalNames": [
+      "Gradac"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Grosuplje": {
+    "count": 5,
+    "displayName": "Grosuplje, Upravna Enota Grosuplje, Slovenija",
+    "lat": 45.9442908,
+    "lon": 14.6642077,
+    "originalNames": [
+      "Grosuplje"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Hajdina": {
+    "count": 1,
+    "displayName": "Hajdina, 2288, Slovenija",
+    "lat": 46.4199076,
+    "lon": 15.8239306,
+    "originalNames": [
+      "Hajdina"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Horjul": {
+    "count": 1,
+    "displayName": "Horjul, Upravna Enota Ljubljana, 1354, Slovenija",
+    "lat": 46.0223241,
+    "lon": 14.2988997,
+    "originalNames": [
+      "Horjul"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Hrastnik": {
+    "count": 3,
+    "displayName": "Hrastnik, Slovenija",
+    "lat": 46.1349361,
+    "lon": 15.1175752,
+    "originalNames": [
+      "Hrastnik"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Hrpelje-Kozina": {
+    "count": 1,
+    "displayName": "Hrpelje-Kozina, Upravna enota Sežana, Slovenija",
+    "lat": 45.5623319,
+    "lon": 14.0125663,
+    "originalNames": [
+      "Hrpelje - Kozina"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Idrija": {
+    "count": 1,
+    "displayName": "Idrija, 5280, Slovenija",
+    "lat": 46.0023983,
+    "lon": 14.0273014,
+    "originalNames": [
+      "Idrija"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ilirska Bistrica": {
+    "count": 1,
+    "displayName": "Ilirska Bistrica, Slovenija",
+    "lat": 45.5772229,
+    "lon": 14.297034,
+    "originalNames": [
+      "Ilirska Bistrica"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ivančna Gorica": {
+    "count": 2,
+    "displayName": "Ivančna Gorica, Slovenija",
+    "lat": 45.9042817,
+    "lon": 14.8121234,
+    "originalNames": [
+      "Ivančna Gorica"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Izola": {
+    "count": 2,
+    "displayName": "Izola, Upravna enota Izola, Slovenija",
+    "lat": 45.5473158,
+    "lon": 13.6478314,
+    "originalNames": [
+      "Izola-Isola"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Jesenice": {
+    "count": 4,
+    "displayName": "Jesenice, Slovenija",
+    "lat": 46.4459152,
+    "lon": 14.0663103,
+    "originalNames": [
+      "Jesenice"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Kamnik": {
+    "count": 5,
+    "displayName": "Kamnik, Upravna Enota Kamnik, Slovenija",
+    "lat": 46.2750998,
+    "lon": 14.6267707,
+    "originalNames": [
+      "Kamnik"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Koper - Capodristria": {
+    "count": 3,
+    "displayName": "Koper, Slovenija",
+    "lat": 45.548058,
+    "lon": 13.7301877,
+    "originalNames": [
+      "Koper - Capodristria"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Kočevje": {
+    "count": 4,
+    "displayName": "Kočevje, Slovenija",
+    "lat": 45.6307761,
+    "lon": 14.8681495,
+    "originalNames": [
+      "Kočevje"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Kranj": {
+    "count": 7,
+    "displayName": "Kranj, 4000, Slovenija",
+    "lat": 46.2432913,
+    "lon": 14.3549353,
+    "originalNames": [
+      "Kranj"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Krško": {
+    "count": 5,
+    "displayName": "Krško, 8270, Slovenija",
+    "lat": 45.9576446,
+    "lon": 15.4946767,
+    "originalNames": [
+      "Krško"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Laško": {
+    "count": 2,
+    "displayName": "Laško, Slovenija",
+    "lat": 46.1279831,
+    "lon": 15.2695511,
+    "originalNames": [
+      "Laško"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Lenart": {
+    "count": 2,
+    "displayName": "Lenart, Slovenija",
+    "lat": 46.5542123,
+    "lon": 15.8113653,
+    "originalNames": [
+      "Lenart"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Lendava": {
+    "count": 2,
+    "displayName": "Lendava, 9220, Slovenija",
+    "lat": 46.5639639,
+    "lon": 16.4526468,
+    "originalNames": [
+      "Lendava"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Litija": {
+    "count": 2,
+    "displayName": "Litija, Upravna Enota Litija, Slovenija",
+    "lat": 46.0496825,
+    "lon": 14.9910757,
+    "originalNames": [
+      "Litija"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana": {
+    "count": 46,
+    "displayName": "Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "lat": 46.0500268,
+    "lon": 14.5069289,
+    "originalNames": [
+      "Ljubjana",
+      "Ljubljana"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljutomer": {
+    "count": 3,
+    "displayName": "Ljutomer, Slovenija",
+    "lat": 46.5221445,
+    "lon": 16.1312973,
+    "originalNames": [
+      "Ljutomer"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Logatec": {
+    "count": 2,
+    "displayName": "Logatec, Upravna Enota Logatec, Slovenija",
+    "lat": 45.9432498,
+    "lon": 14.1799398,
+    "originalNames": [
+      "Logatec"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Lovrenc na Pohorju": {
+    "count": 1,
+    "displayName": "Lovrenc na Pohorju, Slovenija",
+    "lat": 46.5413597,
+    "lon": 15.3885739,
+    "originalNames": [
+      "Lovrenc na Pohorju"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Maribor": {
+    "count": 18,
+    "displayName": "Maribor, 2000, Slovenija",
+    "lat": 46.5576439,
+    "lon": 15.6455854,
+    "originalNames": [
+      "Maribor"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Markovci": {
+    "count": 1,
+    "displayName": "Markovci, 2281, Slovenija",
+    "lat": 46.3947708,
+    "lon": 15.9298496,
+    "originalNames": [
+      "Markovci"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Medvode": {
+    "count": 14,
+    "displayName": "Medvode, Upravna Enota Ljubljana, Slovenija",
+    "lat": 46.1345762,
+    "lon": 14.401056,
+    "originalNames": [
+      "Medvode"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Metlika": {
+    "count": 5,
+    "displayName": "Metlika, Slovenija",
+    "lat": 45.6501029,
+    "lon": 15.3174483,
+    "originalNames": [
+      "Metlika"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Miklavž na Dravskem Polju": {
+    "count": 1,
+    "displayName": "Miklavž na Dravskem polju, Slovenija",
+    "lat": 46.488618,
+    "lon": 15.7015131,
+    "originalNames": [
+      "Miklavž na Dravskem polju"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Mozirje": {
+    "count": 4,
+    "displayName": "Mozirje, 3330, Slovenija",
+    "lat": 46.3396381,
+    "lon": 14.9634205,
+    "originalNames": [
+      "Mozirje"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Murska Sobota": {
+    "count": 6,
+    "displayName": "Murska Sobota, 9000, Slovenija",
+    "lat": 46.6624644,
+    "lon": 16.1655256,
+    "originalNames": [
+      "Murska Sobota"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Nova Gorica": {
+    "count": 6,
+    "displayName": "Nova Gorica, 5000, Slovenija",
+    "lat": 45.9581509,
+    "lon": 13.6474998,
+    "originalNames": [
+      "Nova Gorica"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Novo mesto": {
+    "count": 7,
+    "displayName": "Novo mesto, 8000, Slovenija",
+    "lat": 45.8040475,
+    "lon": 15.1696684,
+    "originalNames": [
+      "Novo mesto"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ormož": {
+    "count": 2,
+    "displayName": "Ormož, Slovenija",
+    "lat": 46.4392811,
+    "lon": 16.1224517,
+    "originalNames": [
+      "Ormož"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Piran": {
+    "count": 1,
+    "displayName": "Piran, Upravna enota Piran, 6630, Slovenija",
+    "lat": 45.5284919,
+    "lon": 13.5684485,
+    "originalNames": [
+      "Piran"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Postojna": {
+    "count": 3,
+    "displayName": "Postojna, Slovenija",
+    "lat": 45.7872735,
+    "lon": 14.1593063,
+    "originalNames": [
+      "Postojna"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Prebold": {
+    "count": 1,
+    "displayName": "Prebold, 3312, Slovenija",
+    "lat": 46.2356948,
+    "lon": 15.0913266,
+    "originalNames": [
+      "Prebold"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Preddvor": {
+    "count": 1,
+    "displayName": "Preddvor, 4205, Slovenija",
+    "lat": 46.3021436,
+    "lon": 14.4216606,
+    "originalNames": [
+      "Preddvor"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ptuj": {
+    "count": 4,
+    "displayName": "Ptuj, 2250, Slovenija",
+    "lat": 46.4198096,
+    "lon": 15.8717378,
+    "originalNames": [
+      "Ptuj"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Puconci": {
+    "count": 1,
+    "displayName": "Puconci, Slovenija",
+    "lat": 46.7043348,
+    "lon": 16.1550852,
+    "originalNames": [
+      "Puconci"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Radeče": {
+    "count": 1,
+    "displayName": "Radeče, Slovenija",
+    "lat": 46.0595553,
+    "lon": 15.1358802,
+    "originalNames": [
+      "Radeče"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Radovljica": {
+    "count": 2,
+    "displayName": "Radovljica, Slovenija",
+    "lat": 46.3450222,
+    "lon": 14.1976318,
+    "originalNames": [
+      "Radovljica"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ravne na Koroškem": {
+    "count": 3,
+    "displayName": "Ravne na Koroškem, Slovenija",
+    "lat": 46.5483658,
+    "lon": 14.9750287,
+    "originalNames": [
+      "Ravne na Koroškem"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Rače - Fram": {
+    "count": 2,
+    "displayName": "Rače-Fram, Slovenija",
+    "lat": 46.4473711,
+    "lon": 15.6536851,
+    "originalNames": [
+      "Rače - Fram",
+      "Rače-Fram"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Renče-Vogrsko": {
+    "count": 1,
+    "displayName": "Renče-Vogrsko, Slovenija",
+    "lat": 45.8950676,
+    "lon": 13.6774482,
+    "originalNames": [
+      "Renče - Vogrsko"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ribnica": {
+    "count": 2,
+    "displayName": "Ribnica, Slovenija",
+    "lat": 45.7280935,
+    "lon": 14.7391,
+    "originalNames": [
+      "Ribnica"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Rogaška Slatina": {
+    "count": 2,
+    "displayName": "Rogaška Slatina, 3250, Slovenija",
+    "lat": 46.2377582,
+    "lon": 15.6269871,
+    "originalNames": [
+      "Rogaška Slatina"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ruše": {
+    "count": 1,
+    "displayName": "Ruše, Slovenija",
+    "lat": 46.5195951,
+    "lon": 15.4921097,
+    "originalNames": [
+      "Ruše"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Selnica ob Dravi": {
+    "count": 2,
+    "displayName": "Selnica ob Dravi, Slovenija",
+    "lat": 46.5508936,
+    "lon": 15.4925414,
+    "originalNames": [
+      "Selnica ob Dravi"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Sevnica": {
+    "count": 6,
+    "displayName": "Sevnica, Slovenija",
+    "lat": 46.0086015,
+    "lon": 15.2624607,
+    "originalNames": [
+      "Sevnica"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Sežana": {
+    "count": 2,
+    "displayName": "Sežana, Upravna enota Sežana, 6210, Slovenija",
+    "lat": 45.7091799,
+    "lon": 13.8730989,
+    "originalNames": [
+      "Sežana"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Slovenj Gradec": {
+    "count": 1,
+    "displayName": "Slovenj Gradec, 2380, Slovenija",
+    "lat": 46.509144,
+    "lon": 15.0790677,
+    "originalNames": [
+      "Slovenj Gradec"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Slovenska Bistrica": {
+    "count": 6,
+    "displayName": "Slovenska Bistrica, Slovenija",
+    "lat": 46.4073813,
+    "lon": 15.5635933,
+    "originalNames": [
+      "Slovenska Bistrica"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Slovenske Konjice": {
+    "count": 2,
+    "displayName": "Slovenske Konjice, 3210, Slovenija",
+    "lat": 46.3381954,
+    "lon": 15.4230172,
+    "originalNames": [
+      "Slovenske Konjice"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Sveti Jurij ob Ščavnici": {
+    "count": 1,
+    "displayName": "Sveti Jurij ob Ščavnici, 9244, Slovenija",
+    "lat": 46.5617918,
+    "lon": 16.0185593,
+    "originalNames": [
+      "Sveti Jurij ob Ščavnici"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Tolmin": {
+    "count": 1,
+    "displayName": "Tolmin, Slovenija",
+    "lat": 46.1437264,
+    "lon": 13.789284,
+    "originalNames": [
+      "Tolmin"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Trbovlje": {
+    "count": 1,
+    "displayName": "Trbovlje, Slovenija",
+    "lat": 46.1370921,
+    "lon": 15.0464786,
+    "originalNames": [
+      "Trbovlje"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Trebnje": {
+    "count": 3,
+    "displayName": "Trebnje, Slovenija",
+    "lat": 45.9081387,
+    "lon": 14.9924479,
+    "originalNames": [
+      "Trebnje"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Trnovska vas": {
+    "count": 1,
+    "displayName": "Trnovska vas, 2254, Slovenija",
+    "lat": 46.5196833,
+    "lon": 15.8867884,
+    "originalNames": [
+      "Trnovska vas"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Trzin": {
+    "count": 1,
+    "displayName": "Trzin, Upravna Enota Domžale, 1236, Slovenija",
+    "lat": 46.1278132,
+    "lon": 14.5444206,
+    "originalNames": [
+      "Trzin"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Tržič": {
+    "count": 2,
+    "displayName": "Tržič, Slovenija",
+    "lat": 46.3797527,
+    "lon": 14.3325113,
+    "originalNames": [
+      "Tržič"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Turnišče": {
+    "count": 2,
+    "displayName": "Turnišče, 9224, Slovenija",
+    "lat": 46.6248885,
+    "lon": 16.3165187,
+    "originalNames": [
+      "Turnišče"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Velenje": {
+    "count": 4,
+    "displayName": "Velenje, 3320, Slovenija",
+    "lat": 46.3592869,
+    "lon": 15.1150301,
+    "originalNames": [
+      "Velenje"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Vransko": {
+    "count": 1,
+    "displayName": "Vransko, 3305, Slovenija",
+    "lat": 46.2432712,
+    "lon": 14.9502677,
+    "originalNames": [
+      "Vransko"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Vrhnika": {
+    "count": 1,
+    "displayName": "Vrhnika, Upravna Enota Vrhnika, 1360, Slovenija",
+    "lat": 45.9475554,
+    "lon": 14.2875904,
+    "originalNames": [
+      "Vrhnika"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Zagorje ob Savi": {
+    "count": 3,
+    "displayName": "Zagorje ob Savi, Slovenija",
+    "lat": 46.1491879,
+    "lon": 14.928592,
+    "originalNames": [
+      "Zagorje ob Savi"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Črenšovci": {
+    "count": 3,
+    "displayName": "Črenšovci, 9232, Slovenija",
+    "lat": 46.5703571,
+    "lon": 16.2946644,
+    "originalNames": [
+      "Črenšovci"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Črnomelj": {
+    "count": 2,
+    "displayName": "Črnomelj, Slovenija",
+    "lat": 45.5250621,
+    "lon": 15.2106903,
+    "originalNames": [
+      "Črnomelj"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Šempeter-Vrtojba": {
+    "count": 2,
+    "displayName": "Šempeter-Vrtojba, 5290, Slovenija",
+    "lat": 45.9178093,
+    "lon": 13.6517004,
+    "originalNames": [
+      "Šempeter - Vrtojba"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Šentilj": {
+    "count": 2,
+    "displayName": "Šentilj, Slovenija",
+    "lat": 46.6696034,
+    "lon": 15.7688306,
+    "originalNames": [
+      "Šentilj v Slov. goricah"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Šentjernej": {
+    "count": 1,
+    "displayName": "Šentjernej, 8310, Slovenija",
+    "lat": 45.825019,
+    "lon": 15.3188067,
+    "originalNames": [
+      "Šentjernej"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Šentjur": {
+    "count": 3,
+    "displayName": "Šentjur, Slovenija",
+    "lat": 46.1890805,
+    "lon": 15.4060254,
+    "originalNames": [
+      "Šentjur"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Škofja Loka": {
+    "count": 5,
+    "displayName": "Škofja Loka, 4220, Slovenija",
+    "lat": 46.165274,
+    "lon": 14.3067474,
+    "originalNames": [
+      "Škofja Loka"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Šmarje pri Jelšah": {
+    "count": 2,
+    "displayName": "Šmarje pri Jelšah, Slovenija",
+    "lat": 46.2289735,
+    "lon": 15.5202579,
+    "originalNames": [
+      "Šmarje pri Jelšah"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Šoštanj": {
+    "count": 1,
+    "displayName": "Šoštanj, Slovenija",
+    "lat": 46.3773929,
+    "lon": 15.0459505,
+    "originalNames": [
+      "Šoštanj"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Žalec": {
+    "count": 2,
+    "displayName": "Žalec, Slovenija",
+    "lat": 46.2611584,
+    "lon": 15.1570151,
+    "originalNames": [
+      "Žalec"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Žiri": {
+    "count": 1,
+    "displayName": "Žiri, 4226, Slovenija",
+    "lat": 46.0442081,
+    "lon": 14.1237102,
+    "originalNames": [
+      "Žiri"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Žužemberk": {
+    "count": 1,
+    "displayName": "Žužemberk, Slovenija",
+    "lat": 45.8072606,
+    "lon": 14.9684808,
+    "originalNames": [
+      "Žužemberk"
+    ],
+    "source": "Nominatim/OpenStreetMap"
+  }
+}

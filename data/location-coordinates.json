@@ -1,0 +1,2201 @@
+{
+  "Ajdovščina||Ajdovščina, Goriška cesta 27A": {
+    "address": "Ajdovščina, Goriška cesta 27A",
+    "count": 1,
+    "displayName": "27a, Goriška cesta, Police, Ajdovščina, 5270, Slovenija",
+    "geocodeQuery": "Goriška cesta 27A, Ajdovščina, Slovenija",
+    "lat": 45.8866891,
+    "lon": 13.8994865,
+    "municipality": "Ajdovščina",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ajdovščina||Ajdovščina, Vipavska cesta 2c": {
+    "address": "Ajdovščina, Vipavska cesta 2c",
+    "count": 1,
+    "displayName": "2c, Vipavska cesta, Šturje, Ajdovščina, 5270, Slovenija",
+    "geocodeQuery": "Vipavska cesta 2c, Ajdovščina, Slovenija",
+    "lat": 45.8858224,
+    "lon": 13.9099859,
+    "municipality": "Ajdovščina",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ajdovščina||Ajdovščina, Vipavska cesta 6": {
+    "address": "Ajdovščina, Vipavska cesta 6",
+    "count": 2,
+    "displayName": "KA3, 6a, Vipavska cesta, Šturje, Ajdovščina, 5270, Slovenija",
+    "geocodeQuery": "Vipavska cesta 6, Ajdovščina, Slovenija",
+    "lat": 45.882035,
+    "lon": 13.9100485,
+    "municipality": "Ajdovščina",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Apače||Apače, Plitvica 11B": {
+    "address": "Apače, Plitvica 11B",
+    "count": 1,
+    "displayName": "11b, Plitvica, Apače, 9253, Slovenija",
+    "geocodeQuery": "Plitvica 11B, Apače, Slovenija",
+    "lat": 46.6769306,
+    "lon": 15.9234534,
+    "municipality": "Apače",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Benedikt||Nasipna ulica 10": {
+    "address": "Nasipna ulica 10",
+    "count": 1,
+    "displayName": "10, Nasipna ulica, Benedikt, 2234, Slovenija",
+    "geocodeQuery": "Nasipna ulica 10, Benedikt, Slovenija",
+    "lat": 46.6105022,
+    "lon": 15.892736,
+    "municipality": "Benedikt",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Bled||Bled, Ljubljanska cesta 4": {
+    "address": "Bled, Ljubljanska cesta 4",
+    "count": 1,
+    "displayName": "Turistični center Bled, 4, Ljubljanska cesta, Mlino, Bled, 4260, Slovenija",
+    "geocodeQuery": "Ljubljanska cesta 4, Bled, Slovenija",
+    "lat": 46.3666764,
+    "lon": 14.1095252,
+    "municipality": "Bled",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Bohinj||Bohinjska Bistrica, Triglavska cesta 16": {
+    "address": "Bohinjska Bistrica, Triglavska cesta 16",
+    "count": 1,
+    "displayName": "Triglavska cesta, Bohinjska Bistrica, Bohinj, 4264, Slovenija",
+    "geocodeQuery": "Triglavska cesta 16, Bohinjska Bistrica, Slovenija",
+    "lat": 46.2715955,
+    "lon": 13.9564642,
+    "municipality": "Bohinj",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Borovnica||Borovnica, Zabočevo 4": {
+    "address": "Borovnica, Zabočevo 4",
+    "count": 1,
+    "displayName": "4, Zabočevo, Prod, Zabočevo, Borovnica, Upravna Enota Vrhnika, 1353, Slovenija",
+    "geocodeQuery": "Zabočevo 4, Borovnica, Slovenija",
+    "lat": 45.9070618,
+    "lon": 14.3989789,
+    "municipality": "Borovnica",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Braslovče||Braslovče, Spodnje Gorče 17": {
+    "address": "Braslovče, Spodnje Gorče 17",
+    "count": 1,
+    "displayName": "Spodnje Gorče, Rakovlje, Braslovče, 3314, Slovenija",
+    "geocodeQuery": "Spodnje Gorče 17, Braslovče, Slovenija",
+    "lat": 46.2776562,
+    "lon": 15.0377919,
+    "municipality": "Braslovče",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Brezovica||Brezovica pri Ljubljani, Cesta na postajo 23": {
+    "address": "Brezovica pri Ljubljani, Cesta na postajo 23",
+    "count": 1,
+    "displayName": "23, Cesta na postajo, Brezovica pri Ljubljani, Brezovica, Upravna Enota Ljubljana, 1351, Slovenija",
+    "geocodeQuery": "Cesta na postajo 23, Brezovica pri Ljubljani, Slovenija",
+    "lat": 46.0215187,
+    "lon": 14.4194741,
+    "municipality": "Brezovica",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Brezovica||Preserje, Podpeč 59": {
+    "address": "Preserje, Podpeč 59",
+    "count": 2,
+    "displayName": "Podpeč, Preserje, Brezovica, Upravna Enota Ljubljana, 1357, Slovenija",
+    "geocodeQuery": "Podpeč 59, Preserje, Slovenija",
+    "lat": 45.9641325,
+    "lon": 14.4134181,
+    "municipality": "Brezovica",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Brežice||Brežice, Lamutova ulica 16": {
+    "address": "Brežice, Lamutova ulica 16",
+    "count": 1,
+    "displayName": "Lamutova ulica, Trnje, Brežice, 8250, Slovenija",
+    "geocodeQuery": "Lamutova ulica 16, Brežice, Slovenija",
+    "lat": 45.9059889,
+    "lon": 15.6049516,
+    "municipality": "Brežice",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Brežice||Gabrje pri Dobovi 47A": {
+    "address": "Gabrje pri Dobovi 47A",
+    "count": 1,
+    "displayName": "Gabrje pri Dobovi, Brežice, 8257, Slovenija",
+    "geocodeQuery": "Gabrje pri Dobovi 47A, Brežice, Slovenija",
+    "lat": 45.9028947,
+    "lon": 15.6507666,
+    "municipality": "Brežice",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Brežice||Sromlje 43A": {
+    "address": "Sromlje 43A",
+    "count": 1,
+    "displayName": "Sromlje, Brežice, 8256, Slovenija",
+    "geocodeQuery": "Sromlje 43A, Brežice, Slovenija",
+    "lat": 45.9894321,
+    "lon": 15.5926304,
+    "municipality": "Brežice",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Brežice||Črnc 68": {
+    "address": "Črnc 68",
+    "count": 1,
+    "displayName": "68, Črnc, Brežice, 8250, Slovenija",
+    "geocodeQuery": "Črnc 68, Brežice, Slovenija",
+    "lat": 45.9172971,
+    "lon": 15.6025655,
+    "municipality": "Brežice",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Cankova||Cankova, Gerlinci 2": {
+    "address": "Cankova, Gerlinci 2",
+    "count": 1,
+    "displayName": "2, Gerlinci, Cankova, 9261, Slovenija",
+    "geocodeQuery": "Gerlinci 2, Cankova, Slovenija",
+    "lat": 46.752152,
+    "lon": 16.012438,
+    "municipality": "Cankova",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Celje||Celje, Lilekova ulica 3": {
+    "address": "Celje, Lilekova ulica 3",
+    "count": 1,
+    "displayName": "Lilekova ulica, Center, Celje, 3000, Slovenija",
+    "geocodeQuery": "Lilekova ulica 3, Celje, Slovenija",
+    "lat": 46.2294265,
+    "lon": 15.2658336,
+    "municipality": "Celje",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Celje||Celje, Ljubljanska cesta 1B": {
+    "address": "Celje, Ljubljanska cesta 1B",
+    "count": 4,
+    "displayName": "1B, Ljubljanska cesta, Center, Celje, 3000, Slovenija",
+    "geocodeQuery": "Ljubljanska cesta 1B, Celje, Slovenija",
+    "lat": 46.229701,
+    "lon": 15.2610466,
+    "municipality": "Celje",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Celje||Celje, Ljubljanska cesta 6": {
+    "address": "Celje, Ljubljanska cesta 6",
+    "count": 1,
+    "displayName": "Maxi palačinke, 6, Ljubljanska cesta, Center, Celje, 3000, Slovenija",
+    "geocodeQuery": "Ljubljanska cesta 6, Celje, Slovenija",
+    "lat": 46.2297832,
+    "lon": 15.2614571,
+    "municipality": "Celje",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Celje||Celje, Miklošičeva ulica 11A": {
+    "address": "Celje, Miklošičeva ulica 11A",
+    "count": 1,
+    "displayName": "Miklošičeva ulica, Center, Celje, 3000, Slovenija",
+    "geocodeQuery": "Miklošičeva ulica 11A, Celje, Slovenija",
+    "lat": 46.2316844,
+    "lon": 15.2637607,
+    "municipality": "Celje",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Celje||Šmartno v Rožni dolini, Jezerce pri Šmartnem 6A": {
+    "address": "Šmartno v Rožni dolini, Jezerce pri Šmartnem 6A",
+    "count": 1,
+    "lat": 46.2293889,
+    "lon": 15.2616828,
+    "missingExactAddress": true,
+    "municipality": "Celje",
+    "source": "Municipality fallback"
+  },
+  "Cerknica||Cerknica, Cesta 4. maja 82": {
+    "address": "Cerknica, Cesta 4. maja 82",
+    "count": 1,
+    "displayName": "82, Cesta 4. maja, Cerknica, 1380, Slovenija",
+    "geocodeQuery": "Cesta 4. maja 82, Cerknica, Slovenija",
+    "lat": 45.7950576,
+    "lon": 14.3588894,
+    "municipality": "Cerknica",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Domžale||Domžale, Ljubljanska cesta 66": {
+    "address": "Domžale, Ljubljanska cesta 66",
+    "count": 1,
+    "displayName": "Pər Cêrarjə, 66, Ljubljanska cesta, Spodnje Domžale, Podrečje, Domžale, Upravna Enota Domžale, 1230, Slovenija",
+    "geocodeQuery": "Ljubljanska cesta 66, Domžale, Slovenija",
+    "lat": 46.1382139,
+    "lon": 14.5936314,
+    "municipality": "Domžale",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Domžale||Domžale, Ljubljanska cesta 91": {
+    "address": "Domžale, Ljubljanska cesta 91",
+    "count": 1,
+    "displayName": "91, Ljubljanska cesta, Zgornje Domžale, Groblje, Domžale, Upravna Enota Domžale, 1230, Slovenija",
+    "geocodeQuery": "Ljubljanska cesta 91, Domžale, Slovenija",
+    "lat": 46.1417016,
+    "lon": 14.5951136,
+    "municipality": "Domžale",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Domžale||Ihan, Breznikova cesta 97": {
+    "address": "Ihan, Breznikova cesta 97",
+    "count": 1,
+    "displayName": "97, Breznikova cesta, Ostriževa vas, Selo pri Ihanu, Domžale, Upravna Enota Domžale, 1230, Slovenija",
+    "geocodeQuery": "Ihan, Breznikova cesta 97, Domžale, Slovenija",
+    "lat": 46.1133136,
+    "lon": 14.6211771,
+    "municipality": "Domžale",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Domžale||Ljubljanska cesta 76": {
+    "address": "Ljubljanska cesta 76",
+    "count": 1,
+    "displayName": "76, Ljubljanska cesta, Spodnje Domžale, Podrečje, Domžale, Upravna Enota Domžale, 1230, Slovenija",
+    "geocodeQuery": "Ljubljanska cesta 76, Domžale, Slovenija",
+    "lat": 46.1400252,
+    "lon": 14.5934941,
+    "municipality": "Domžale",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Domžale||Prelog, Prečna pot 6": {
+    "address": "Prelog, Prečna pot 6",
+    "count": 1,
+    "lat": 46.1394296,
+    "lon": 14.5944553,
+    "missingExactAddress": true,
+    "municipality": "Domžale",
+    "source": "Municipality fallback"
+  },
+  "Gorenja vas - Poljane||Gorenja vas, Hlavče Njive 10": {
+    "address": "Gorenja vas, Hlavče Njive 10",
+    "count": 1,
+    "lat": 46.1087374,
+    "lon": 14.1268461,
+    "missingExactAddress": true,
+    "municipality": "Gorenja vas - Poljane",
+    "source": "Municipality fallback"
+  },
+  "Gorenja vas - Poljane||Gorenja vas, Poljanska cesta 57": {
+    "address": "Gorenja vas, Poljanska cesta 57",
+    "count": 1,
+    "displayName": "Foto Vito, 57, Poljanska cesta, Gorenja vas, Gorenja vas-Poljane, 4224, Slovenija",
+    "geocodeQuery": "Poljanska cesta 57, Gorenja vas, Slovenija",
+    "lat": 46.105704,
+    "lon": 14.1427761,
+    "municipality": "Gorenja vas - Poljane",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Gorenja vas - Poljane||Poljanska cesta 57": {
+    "address": "Poljanska cesta 57",
+    "count": 1,
+    "displayName": "Foto Vito, 57, Poljanska cesta, Gorenja vas, Gorenja vas-Poljane, 4224, Slovenija",
+    "geocodeQuery": "Poljanska cesta 57, Gorenja vas - Poljane, Slovenija",
+    "lat": 46.105704,
+    "lon": 14.1427761,
+    "municipality": "Gorenja vas - Poljane",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Gorišnica||Gorišnica, Gorišnica 118": {
+    "address": "Gorišnica, Gorišnica 118",
+    "count": 2,
+    "displayName": "118, Gorišnica, Placerovci, Gorišnica, 2272, Slovenija",
+    "geocodeQuery": "Gorišnica 118, Gorišnica, Slovenija",
+    "lat": 46.4145233,
+    "lon": 16.0146976,
+    "municipality": "Gorišnica",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Gornja Radgona||Spodnji Ivanjci, Očeslavci 35A": {
+    "address": "Spodnji Ivanjci, Očeslavci 35A",
+    "count": 1,
+    "displayName": "35a, Očeslavci, Spodnji Ivanjci, Gornja Radgona, 9245, Slovenija",
+    "geocodeQuery": "Očeslavci 35A, Spodnji Ivanjci, Slovenija",
+    "lat": 46.6077812,
+    "lon": 16.0096803,
+    "municipality": "Gornja Radgona",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Gradac||Gradac, Primostek 7": {
+    "address": "Gradac, Primostek 7",
+    "count": 1,
+    "displayName": "7, Primostek, Metlika, 8332, Slovenija",
+    "geocodeQuery": "Primostek 7, Gradac, Slovenija",
+    "lat": 45.6269558,
+    "lon": 15.296648,
+    "municipality": "Gradac",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Grosuplje||Grosuplje, Adamičeva cesta 24": {
+    "address": "Grosuplje, Adamičeva cesta 24",
+    "count": 1,
+    "displayName": "24, Adamičeva cesta, Grosuplje, Upravna Enota Grosuplje, 1290, Slovenija",
+    "geocodeQuery": "Adamičeva cesta 24, Grosuplje, Slovenija",
+    "lat": 45.956534,
+    "lon": 14.6590546,
+    "municipality": "Grosuplje",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Grosuplje||Grosuplje, Taborska cesta 4": {
+    "address": "Grosuplje, Taborska cesta 4",
+    "count": 4,
+    "displayName": "4, Taborska cesta, Sončni dvori, Grosuplje, Upravna Enota Grosuplje, 1290, Slovenija",
+    "geocodeQuery": "Taborska cesta 4, Grosuplje, Slovenija",
+    "lat": 45.957297,
+    "lon": 14.6526072,
+    "municipality": "Grosuplje",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Hajdina||Hajdina, Spodnja Hajdina 19a": {
+    "address": "Hajdina, Spodnja Hajdina 19a",
+    "count": 1,
+    "displayName": "19a, Spodnja Hajdina, Breg, Spodnja Hajdina, Hajdina, 2288, Slovenija",
+    "geocodeQuery": "Spodnja Hajdina 19a, Hajdina, Slovenija",
+    "lat": 46.4138355,
+    "lon": 15.8410691,
+    "municipality": "Hajdina",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Horjul||Vrhniška cesta 6": {
+    "address": "Vrhniška cesta 6",
+    "count": 1,
+    "displayName": "6, Vrhniška cesta, Loparija, Ljubgojna, Horjul, Upravna Enota Ljubljana, 1354, Slovenija",
+    "geocodeQuery": "Vrhniška cesta 6, Horjul, Slovenija",
+    "lat": 46.0215907,
+    "lon": 14.3002922,
+    "municipality": "Horjul",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Hrastnik||Dol pri Hrastniku, Gore 38D": {
+    "address": "Dol pri Hrastniku, Gore 38D",
+    "count": 1,
+    "lat": 46.1349361,
+    "lon": 15.1175752,
+    "missingExactAddress": true,
+    "municipality": "Hrastnik",
+    "source": "Municipality fallback"
+  },
+  "Hrastnik||Dol pri Hrastniku, Trg borcev NOB 16": {
+    "address": "Dol pri Hrastniku, Trg borcev NOB 16",
+    "count": 1,
+    "displayName": "Trg borcev NOB, Novi Dol, Dol pri Hrastniku, Hrastnik, 1453, Slovenija",
+    "geocodeQuery": "Trg borcev NOB 16, Dol pri Hrastniku, Slovenija",
+    "lat": 46.1415724,
+    "lon": 15.1151506,
+    "municipality": "Hrastnik",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Hrastnik||Hrastnik, Trg Franca Kozarja 14A": {
+    "address": "Hrastnik, Trg Franca Kozarja 14A",
+    "count": 1,
+    "displayName": "14 A, Trg Franca Kozarja, Hrastnik, 1430, Slovenija",
+    "geocodeQuery": "Trg Franca Kozarja 14A, Hrastnik, Slovenija",
+    "lat": 46.1468332,
+    "lon": 15.0842176,
+    "municipality": "Hrastnik",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Hrpelje-Kozina||Kozina, Beka 14": {
+    "address": "Kozina, Beka 14",
+    "count": 1,
+    "displayName": "14, Beka, Hrpelje-Kozina, Upravna enota Sežana, 6240, Slovenija",
+    "geocodeQuery": "Beka 14, Kozina, Slovenija",
+    "lat": 45.5997785,
+    "lon": 13.8930128,
+    "municipality": "Hrpelje-Kozina",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Idrija||Idrija,Mestni trg 8": {
+    "address": "Idrija,Mestni trg 8",
+    "count": 1,
+    "displayName": "8, Mestni trg, Pront, Bašerija, Idrija, 5280, Slovenija",
+    "geocodeQuery": "Mestni trg 8, Idrija, Slovenija",
+    "lat": 46.0013648,
+    "lon": 14.0221132,
+    "municipality": "Idrija",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ilirska Bistrica||Ilirska Bistrica, Rozmanova 11": {
+    "address": "Ilirska Bistrica, Rozmanova 11",
+    "count": 1,
+    "displayName": "11, Rozmanova ulica, Gabrje, Ilirska Bistrica, 6250, Slovenija",
+    "geocodeQuery": "Rozmanova 11, Ilirska Bistrica, Slovenija",
+    "lat": 45.5624592,
+    "lon": 14.2462945,
+    "municipality": "Ilirska Bistrica",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ivančna Gorica||Gabrje pri Stični 45": {
+    "address": "Gabrje pri Stični 45",
+    "count": 1,
+    "lat": 45.9042817,
+    "lon": 14.8121234,
+    "missingExactAddress": true,
+    "municipality": "Ivančna Gorica",
+    "source": "Municipality fallback"
+  },
+  "Ivančna Gorica||Ivančna Gorica, Sokolska ulica 5": {
+    "address": "Ivančna Gorica, Sokolska ulica 5",
+    "count": 1,
+    "displayName": "5, Sokolska ulica, Ivančna Gorica, 1295, Slovenija",
+    "geocodeQuery": "Sokolska ulica 5, Ivančna Gorica, Slovenija",
+    "lat": 45.9382565,
+    "lon": 14.8044724,
+    "municipality": "Ivančna Gorica",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Izola||Izola, Pekarniška ulica 1": {
+    "address": "Izola, Pekarniška ulica 1",
+    "count": 1,
+    "displayName": "Pekarniška ulica, Izola / Isola (naselje), Izola, Upravna enota Izola, 6311, Slovenija",
+    "geocodeQuery": "Pekarniška ulica 1, Izola, Slovenija",
+    "lat": 45.5374335,
+    "lon": 13.6593375,
+    "municipality": "Izola",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Izola||Izola, Ulica oktobrske revolucije 2": {
+    "address": "Izola, Ulica oktobrske revolucije 2",
+    "count": 1,
+    "displayName": "2, Ulica oktobrske revolucije, Izola / Isola (naselje), Izola, Upravna enota Izola, 6310, Slovenija",
+    "geocodeQuery": "Ulica oktobrske revolucije 2, Izola, Slovenija",
+    "lat": 45.5356615,
+    "lon": 13.6613659,
+    "municipality": "Izola",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Jesenice||Blejska Dobrava, Blejska Dobrava 34A": {
+    "address": "Blejska Dobrava, Blejska Dobrava 34A",
+    "count": 1,
+    "displayName": "34a, Blejska Dobrava, Jesenice, 4273, Slovenija",
+    "geocodeQuery": "Blejska Dobrava 34A, Blejska Dobrava, Slovenija",
+    "lat": 46.410799,
+    "lon": 14.0964206,
+    "municipality": "Jesenice",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Jesenice||Jesenice, Cesta železarjev 4b": {
+    "address": "Jesenice, Cesta železarjev 4b",
+    "count": 3,
+    "displayName": "Lesnina XXXL, Jesenice, trgovina s pohištvom, 4b, Cesta železarjev, Podmežakla, Jesenice, 4270, Slovenija",
+    "geocodeQuery": "Cesta železarjev 4b, Jesenice, Slovenija",
+    "lat": 46.4324436,
+    "lon": 14.0615955,
+    "municipality": "Jesenice",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Kamnik||Godič 68E": {
+    "address": "Godič 68E",
+    "count": 1,
+    "displayName": "68e, Godič, Podjelše, Godič, Kamnik, Upravna Enota Kamnik, 1242, Slovenija",
+    "geocodeQuery": "Godič 68E, Kamnik, Slovenija",
+    "lat": 46.2538485,
+    "lon": 14.6087242,
+    "municipality": "Kamnik",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Kamnik||Kamnik, Glavni trg 25": {
+    "address": "Kamnik, Glavni trg 25",
+    "count": 1,
+    "displayName": "25, Glavni trg, Graben, Mekinje, Kamnik, Upravna Enota Kamnik, 1241, Slovenija",
+    "geocodeQuery": "Glavni trg 25, Kamnik, Slovenija",
+    "lat": 46.226152,
+    "lon": 14.6120648,
+    "municipality": "Kamnik",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Kamnik||Kamnik, Ljubljanska cesta 3D": {
+    "address": "Kamnik, Ljubljanska cesta 3D",
+    "count": 1,
+    "displayName": "Kamniška Pekarna, 3d, Ljubljanska cesta, Šutna, Spodnje Perovo, Kamnik, Upravna Enota Kamnik, 1241, Slovenija",
+    "geocodeQuery": "Ljubljanska cesta 3D, Kamnik, Slovenija",
+    "lat": 46.2189751,
+    "lon": 14.605012,
+    "municipality": "Kamnik",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Kamnik||Kamnik, Ljubljanska cesta 43A": {
+    "address": "Kamnik, Ljubljanska cesta 43A",
+    "count": 2,
+    "displayName": "43a, Ljubljanska cesta, Bakovnik, Šmarca, Kamnik, Upravna Enota Kamnik, 1241, Slovenija",
+    "geocodeQuery": "Ljubljanska cesta 43A, Kamnik, Slovenija",
+    "lat": 46.2014705,
+    "lon": 14.5962439,
+    "municipality": "Kamnik",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Koper - Capodristria||Koper, Pristaniška ulica 2": {
+    "address": "Koper, Pristaniška ulica 2",
+    "count": 1,
+    "displayName": "Tržnica Koper, 2, Pristaniška ulica, Olmo, Koper / Capodistria (naselje), Koper, Upravna enota Koper, 6000, Slovenija",
+    "geocodeQuery": "Pristaniška ulica 2, Koper, Slovenija",
+    "lat": 45.5461359,
+    "lon": 13.7258337,
+    "municipality": "Koper - Capodristria",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Koper - Capodristria||Koper, Čevljarska ulica 23": {
+    "address": "Koper, Čevljarska ulica 23",
+    "count": 2,
+    "displayName": "23, Čevljarska ulica, Olmo, Koper / Capodistria (naselje), Koper, Upravna enota Koper, 6000, Slovenija",
+    "geocodeQuery": "Čevljarska ulica 23, Koper, Slovenija",
+    "lat": 45.5469954,
+    "lon": 13.7293869,
+    "municipality": "Koper - Capodristria",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Kočevje||Kočevje, Ljubljanska cesta 5": {
+    "address": "Kočevje, Ljubljanska cesta 5",
+    "count": 2,
+    "displayName": "5c, Ljubljanska cesta, Trata, Kočevje, 1330, Slovenija",
+    "geocodeQuery": "Ljubljanska cesta 5, Kočevje, Slovenija",
+    "lat": 45.6403099,
+    "lon": 14.8584329,
+    "municipality": "Kočevje",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Kočevje||Kočevje, Trg zbora odposlancev 68": {
+    "address": "Kočevje, Trg zbora odposlancev 68",
+    "count": 1,
+    "displayName": "68, Trg zbora odposlancev, Trata, Kočevje, 1330, Slovenija",
+    "geocodeQuery": "Trg zbora odposlancev 68, Kočevje, Slovenija",
+    "lat": 45.6376168,
+    "lon": 14.8606814,
+    "municipality": "Kočevje",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Kočevje||Novi Lazi 15A": {
+    "address": "Novi Lazi 15A",
+    "count": 1,
+    "displayName": "15a, Novi Lazi, Kočevska Reka, Kočevje, 1338, Slovenija",
+    "geocodeQuery": "Novi Lazi 15A, Kočevje, Slovenija",
+    "lat": 45.5737393,
+    "lon": 14.8459876,
+    "municipality": "Kočevje",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Kranj||Kranj, Cesta Staneta Žagarja 19": {
+    "address": "Kranj, Cesta Staneta Žagarja 19",
+    "count": 1,
+    "displayName": "19, Cesta Staneta Žagarja, Huje, Kranj, 4000, Slovenija",
+    "geocodeQuery": "Cesta Staneta Žagarja 19, Kranj, Slovenija",
+    "lat": 46.2468768,
+    "lon": 14.3583982,
+    "municipality": "Kranj",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Kranj||Kranj, Cesta Staneta Žagarja 32": {
+    "address": "Kranj, Cesta Staneta Žagarja 32",
+    "count": 1,
+    "displayName": "32, Cesta Staneta Žagarja, Huje, Kranj, 4000, Slovenija",
+    "geocodeQuery": "Cesta Staneta Žagarja 32, Kranj, Slovenija",
+    "lat": 46.2462992,
+    "lon": 14.3631241,
+    "municipality": "Kranj",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Kranj||Kranj, Jezerska cesta 22": {
+    "address": "Kranj, Jezerska cesta 22",
+    "count": 1,
+    "displayName": "22, Jezerska cesta, Primskovo, Kranj, 4000, Slovenija",
+    "geocodeQuery": "Jezerska cesta 22, Kranj, Slovenija",
+    "lat": 46.2464658,
+    "lon": 14.3698606,
+    "municipality": "Kranj",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Kranj||Kranj, Ljubljanska cesta 5": {
+    "address": "Kranj, Ljubljanska cesta 5",
+    "count": 1,
+    "displayName": "5, Ljubljanska cesta, Huje, Kranj, 4000, Slovenija",
+    "geocodeQuery": "Ljubljanska cesta 5, Kranj, Slovenija",
+    "lat": 46.2385669,
+    "lon": 14.3538167,
+    "municipality": "Kranj",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Kranj||Kranj, Slovenski trg 6": {
+    "address": "Kranj, Slovenski trg 6",
+    "count": 1,
+    "displayName": "6, Slovenski trg, Huje, Kranj, 4000, Slovenija",
+    "geocodeQuery": "Slovenski trg 6, Kranj, Slovenija",
+    "lat": 46.2428134,
+    "lon": 14.3565197,
+    "municipality": "Kranj",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Kranj||Podreča 86": {
+    "address": "Podreča 86",
+    "count": 1,
+    "displayName": "Podreča, Kranj, 1216, Slovenija",
+    "geocodeQuery": "Podreča 86, Kranj, Slovenija",
+    "lat": 46.1723236,
+    "lon": 14.41139,
+    "municipality": "Kranj",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Kranj||Ulica Mirka Vadnova 19": {
+    "address": "Ulica Mirka Vadnova 19",
+    "count": 1,
+    "displayName": "19, Ulica Mirka Vadnova, Primskovo, Kranj, 4000, Slovenija",
+    "geocodeQuery": "Ulica Mirka Vadnova 19, Kranj, Slovenija",
+    "lat": 46.2471535,
+    "lon": 14.3742215,
+    "municipality": "Kranj",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Krško||Brestanica, Cesta prvih borcev 6": {
+    "address": "Brestanica, Cesta prvih borcev 6",
+    "count": 1,
+    "displayName": "6, Cesta prvih borcev, Brestanica, Krško, 8280, Slovenija",
+    "geocodeQuery": "Cesta prvih borcev 6, Brestanica, Slovenija",
+    "lat": 45.9944297,
+    "lon": 15.47585,
+    "municipality": "Krško",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Krško||Cesta krških žrtev 141": {
+    "address": "Cesta krških žrtev 141",
+    "count": 4,
+    "displayName": "Supernova Qlandia Krško, 141, Cesta krških žrtev, Leskovec pri Krškem, Krško, 8270, Slovenija",
+    "geocodeQuery": "Cesta krških žrtev 141, Krško, Slovenija",
+    "lat": 45.9388265,
+    "lon": 15.4864346,
+    "municipality": "Krško",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Laško||Laško, Poženelova ulica 7": {
+    "address": "Laško, Poženelova ulica 7",
+    "count": 1,
+    "displayName": "7, Poženelova ulica, Laško, 3270, Slovenija",
+    "geocodeQuery": "Poženelova ulica 7, Laško, Slovenija",
+    "lat": 46.1633538,
+    "lon": 15.2297799,
+    "municipality": "Laško",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Laško||Laško, Strmca 107": {
+    "address": "Laško, Strmca 107",
+    "count": 1,
+    "displayName": "Strmca, Laško, 3270, Slovenija",
+    "geocodeQuery": "Strmca 107, Laško, Slovenija",
+    "lat": 46.1479511,
+    "lon": 15.2292344,
+    "municipality": "Laško",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Lenart||Lenart v Slov. goricah, Trg osvoboditve 1": {
+    "address": "Lenart v Slov. goricah, Trg osvoboditve 1",
+    "count": 1,
+    "displayName": "1, Trg osvoboditve, Lenart v Slovenskih goricah, Lenart, 2230, Slovenija",
+    "geocodeQuery": "Trg osvoboditve 1, Lenart v Slov. goricah, Slovenija",
+    "lat": 46.5761327,
+    "lon": 15.82988,
+    "municipality": "Lenart",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Lenart||Lenart, Trg osvoboditve 3": {
+    "address": "Lenart, Trg osvoboditve 3",
+    "count": 1,
+    "displayName": "3, Trg osvoboditve, Lenart v Slovenskih goricah, Lenart, 2230, Slovenija",
+    "geocodeQuery": "Trg osvoboditve 3, Lenart, Slovenija",
+    "lat": 46.5763061,
+    "lon": 15.8302722,
+    "municipality": "Lenart",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Lendava||Lendava, Glavna ulica 15": {
+    "address": "Lendava, Glavna ulica 15",
+    "count": 2,
+    "displayName": "15, Glavna ulica, Lendava, 9220, Slovenija",
+    "geocodeQuery": "Glavna ulica 15, Lendava, Slovenija",
+    "lat": 46.5646033,
+    "lon": 16.4522426,
+    "municipality": "Lendava",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Litija||Litija, Sitarjevška cesta 28": {
+    "address": "Litija, Sitarjevška cesta 28",
+    "count": 1,
+    "displayName": "28, Sitarjevška cesta, Litija, Upravna Enota Litija, 1270, Slovenija",
+    "geocodeQuery": "Sitarjevška cesta 28, Litija, Slovenija",
+    "lat": 46.0505354,
+    "lon": 14.8329595,
+    "municipality": "Litija",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Litija||Litija, Valvazorjev trg 18": {
+    "address": "Litija, Valvazorjev trg 18",
+    "count": 1,
+    "displayName": "18, Valvazorjev trg, Litija, Upravna Enota Litija, 1270, Slovenija",
+    "geocodeQuery": "Valvazorjev trg 18, Litija, Slovenija",
+    "lat": 46.0564155,
+    "lon": 14.831512,
+    "municipality": "Litija",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Celovška cesta 97": {
+    "address": "Celovška cesta 97",
+    "count": 1,
+    "displayName": "97, Celovška cesta, Spodnja Šiška, Četrtna skupnost Šiška, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Celovška cesta 97, Ljubljana, Slovenija",
+    "lat": 46.0666468,
+    "lon": 14.4922864,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Chengdujska cesta 30": {
+    "address": "Chengdujska cesta 30",
+    "count": 1,
+    "displayName": "30, Chengdujska cesta, Studenec, Četrtna skupnost Moste, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Chengdujska cesta 30, Ljubljana, Slovenija",
+    "lat": 46.0525115,
+    "lon": 14.5648782,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Dunajska cesta 159": {
+    "address": "Dunajska cesta 159",
+    "count": 2,
+    "displayName": "159, Dunajska cesta, BS6, Brinje, Četrtna skupnost Bežigrad, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Dunajska cesta 159, Ljubljana, Slovenija",
+    "lat": 46.0818719,
+    "lon": 14.5128084,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Ameiška ulica 13": {
+    "address": "Ljubljana, Ameiška ulica 13",
+    "count": 2,
+    "lat": 46.0500268,
+    "lon": 14.5069289,
+    "missingExactAddress": true,
+    "municipality": "Ljubljana",
+    "source": "Municipality fallback"
+  },
+  "Ljubljana||Ljubljana, Brnčičeva ulica 13": {
+    "address": "Ljubljana, Brnčičeva ulica 13",
+    "count": 1,
+    "displayName": "13, Brnčičeva ulica, Brod, Ljubljana, Upravna Enota Ljubljana, 1231, Slovenija",
+    "geocodeQuery": "Brnčičeva ulica 13, Ljubljana, Slovenija",
+    "lat": 46.0991552,
+    "lon": 14.5411817,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Cankarjeva cesta 7": {
+    "address": "Ljubljana, Cankarjeva cesta 7",
+    "count": 6,
+    "displayName": "7, Cankarjeva cesta, Vrtača, Grajski grič, Četrtna skupnost Center, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Cankarjeva cesta 7, Ljubljana, Slovenija",
+    "lat": 46.0525925,
+    "lon": 14.5020058,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Celovška cesta 95A": {
+    "address": "Ljubljana, Celovška cesta 95A",
+    "count": 1,
+    "displayName": "95a, Celovška cesta, Spodnja Šiška, Četrtna skupnost Šiška, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Celovška cesta 95A, Ljubljana, Slovenija",
+    "lat": 46.0664872,
+    "lon": 14.4924424,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Cesta v Mestni log 55": {
+    "address": "Ljubljana, Cesta v Mestni log 55",
+    "count": 2,
+    "displayName": "Murgle Center, 55, Cesta v Mestni log, Sibirija, Četrtna skupnost Trnovo, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Cesta v Mestni log 55, Ljubljana, Slovenija",
+    "lat": 46.0361395,
+    "lon": 14.4894893,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Cigaletova ulica 15": {
+    "address": "Ljubljana, Cigaletova ulica 15",
+    "count": 2,
+    "displayName": "Telekom Slovenije, 15, Cigaletova ulica, Ledina, Grajski grič, Četrtna skupnost Center, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Cigaletova ulica 15, Ljubljana, Slovenija",
+    "lat": 46.0572667,
+    "lon": 14.5067909,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Dunajska cesta 57": {
+    "address": "Ljubljana, Dunajska cesta 57",
+    "count": 1,
+    "displayName": "57, Dunajska cesta, Zupančičeva jama, Četrtna skupnost Bežigrad, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Dunajska cesta 57, Ljubljana, Slovenija",
+    "lat": 46.0654073,
+    "lon": 14.5088027,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Hafnerjeva ulica 8A": {
+    "address": "Ljubljana, Hafnerjeva ulica 8A",
+    "count": 1,
+    "displayName": "8a, Hafnerjeva ulica, Poljane, Pržan, Četrtna skupnost Šentvid, Ljubljana, Upravna Enota Ljubljana, 1210, Slovenija",
+    "geocodeQuery": "Hafnerjeva ulica 8A, Ljubljana, Slovenija",
+    "lat": 46.0930126,
+    "lon": 14.4727396,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Jurčkova cesta 99": {
+    "address": "Ljubljana, Jurčkova cesta 99",
+    "count": 1,
+    "displayName": "Jurčkova cesta, Industrijska cona Rudnik, Četrtna skupnost Rudnik, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Jurčkova cesta 99, Ljubljana, Slovenija",
+    "lat": 46.0156725,
+    "lon": 14.538948,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Levičnikova ulica 14A": {
+    "address": "Ljubljana, Levičnikova ulica 14A",
+    "count": 2,
+    "displayName": "Levičnikova ulica, Koseze, Četrtna skupnost Šiška, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Levičnikova ulica 14A, Ljubljana, Slovenija",
+    "lat": 46.0742184,
+    "lon": 14.4740761,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Litijska cesta 41": {
+    "address": "Ljubljana, Litijska cesta 41",
+    "count": 1,
+    "displayName": "41, Litijska cesta, Štepanja vas, Štepanjsko naselje, Četrtna skupnost Golovec, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Litijska cesta 41, Ljubljana, Slovenija",
+    "lat": 46.0480695,
+    "lon": 14.5428321,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Miklošičeva cesta 13": {
+    "address": "Ljubljana, Miklošičeva cesta 13",
+    "count": 1,
+    "displayName": "13, Miklošičeva cesta, Ledina, Grajski grič, Četrtna skupnost Center, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Miklošičeva cesta 13, Ljubljana, Slovenija",
+    "lat": 46.0567217,
+    "lon": 14.5079684,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Miklošičeva cesta 36": {
+    "address": "Ljubljana, Miklošičeva cesta 36",
+    "count": 2,
+    "displayName": "36, Miklošičeva cesta, Ledina, Grajski grič, Četrtna skupnost Center, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Miklošičeva cesta 36, Ljubljana, Slovenija",
+    "lat": 46.05699,
+    "lon": 14.5084993,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Pilonova ulica 10": {
+    "address": "Ljubljana, Pilonova ulica 10",
+    "count": 1,
+    "displayName": "10, Pilonova ulica, Kamna Gorica, Četrtna skupnost Dravlje, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Pilonova ulica 10, Ljubljana, Slovenija",
+    "lat": 46.0821251,
+    "lon": 14.4591473,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Polje, cesta XLVI 5": {
+    "address": "Ljubljana, Polje, cesta XLVI 5",
+    "count": 1,
+    "displayName": "5, Polje, cesta XLVI, Novo Polje, Četrtna skupnost Polje, Ljubljana, Upravna Enota Ljubljana, 1260, Slovenija",
+    "geocodeQuery": "cesta XLVI 5, Ljubljana, Polje, Slovenija",
+    "lat": 46.0582338,
+    "lon": 14.5833758,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Prušnikova ulica 77": {
+    "address": "Ljubljana, Prušnikova ulica 77",
+    "count": 1,
+    "displayName": "77, Prušnikova ulica, Podgora, Pržan, Četrtna skupnost Šentvid, Dvor, Ljubljana, Upravna Enota Ljubljana, 1210, Slovenija",
+    "geocodeQuery": "Prušnikova ulica 77, Ljubljana, Slovenija",
+    "lat": 46.0956628,
+    "lon": 14.4677181,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Ptujska ulica 1A": {
+    "address": "Ljubljana, Ptujska ulica 1A",
+    "count": 1,
+    "displayName": "1a, Ptujska ulica, Brinje, Četrtna skupnost Bežigrad, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Ptujska ulica 1A, Ljubljana, Slovenija",
+    "lat": 46.0698179,
+    "lon": 14.5108823,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Slovenčeva ulica 23": {
+    "address": "Ljubljana, Slovenčeva ulica 23",
+    "count": 1,
+    "displayName": "23, Slovenčeva ulica, BS6, Brinje, Četrtna skupnost Bežigrad, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Slovenčeva ulica 23, Ljubljana, Slovenija",
+    "lat": 46.0818703,
+    "lon": 14.5066187,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Trubarjeva cesta 38": {
+    "address": "Ljubljana, Trubarjeva cesta 38",
+    "count": 1,
+    "displayName": "38, Trubarjeva cesta, Ledina, Grajski grič, Četrtna skupnost Center, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Trubarjeva cesta 38, Ljubljana, Slovenija",
+    "lat": 46.0524077,
+    "lon": 14.5107999,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Tržaška cesta 5": {
+    "address": "Ljubljana, Tržaška cesta 5",
+    "count": 1,
+    "displayName": "5, Tržaška cesta, Kolezija, Četrtna skupnost Vič, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Tržaška cesta 5, Ljubljana, Slovenija",
+    "lat": 46.0467467,
+    "lon": 14.4938452,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Tržaška cesta 69": {
+    "address": "Ljubljana, Tržaška cesta 69",
+    "count": 1,
+    "displayName": "69, Tržaška cesta, Glince, Četrtna skupnost Vič, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Tržaška cesta 69, Ljubljana, Slovenija",
+    "lat": 46.0428879,
+    "lon": 14.4808412,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, V dolini 4": {
+    "address": "Ljubljana, V dolini 4",
+    "count": 3,
+    "displayName": "Fotoprijatelj, 4, V Dolini, Tomačevo, Četrtna skupnost Bežigrad, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "V dolini 4, Ljubljana, Slovenija",
+    "lat": 46.0800792,
+    "lon": 14.5373549,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Vodnikova cesta 187": {
+    "address": "Ljubljana, Vodnikova cesta 187",
+    "count": 1,
+    "displayName": "Pustotnik, 187, Vodnikova cesta, Koseze, Četrtna skupnost Šiška, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Vodnikova cesta 187, Ljubljana, Slovenija",
+    "lat": 46.0738384,
+    "lon": 14.4745049,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Zaloška cesta 163": {
+    "address": "Ljubljana, Zaloška cesta 163",
+    "count": 2,
+    "displayName": "163, Zaloška cesta, Nove Fužine, Četrtna skupnost Moste, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Zaloška cesta 163, Ljubljana, Slovenija",
+    "lat": 46.0564835,
+    "lon": 14.5597947,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Zaloška cesta 47": {
+    "address": "Ljubljana, Zaloška cesta 47",
+    "count": 3,
+    "displayName": "47, Zaloška cesta, Selo, Kodeljevo, Četrtna skupnost Moste, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Zaloška cesta 47, Ljubljana, Slovenija",
+    "lat": 46.0552828,
+    "lon": 14.5320069,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Zaloška cesta 54,": {
+    "address": "Ljubljana, Zaloška cesta 54,",
+    "count": 1,
+    "displayName": "54, Zaloška cesta, Selo, Kodeljevo, Četrtna skupnost Moste, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Zaloška cesta 54, Ljubljana, Slovenija",
+    "lat": 46.0557471,
+    "lon": 14.5352218,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljubljana||Ljubljana, Zemljemerska ulica 11": {
+    "address": "Ljubljana, Zemljemerska ulica 11",
+    "count": 1,
+    "displayName": "11, Zemljemerska ulica, Poljane, Četrtna skupnost Center, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenija",
+    "geocodeQuery": "Zemljemerska ulica 11, Ljubljana, Slovenija",
+    "lat": 46.0465044,
+    "lon": 14.5184296,
+    "municipality": "Ljubljana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljutomer||Ljutomer, Glavni trg 11B": {
+    "address": "Ljutomer, Glavni trg 11B",
+    "count": 1,
+    "displayName": "Caffe Atlantis, 11b, Glavni trg, Ljutomer, 9240, Slovenija",
+    "geocodeQuery": "Glavni trg 11B, Ljutomer, Slovenija",
+    "lat": 46.5185221,
+    "lon": 16.1968714,
+    "municipality": "Ljutomer",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ljutomer||Ljutomer, Glavni trg 1A": {
+    "address": "Ljutomer, Glavni trg 1A",
+    "count": 2,
+    "displayName": "1A, Glavni trg, Ljutomer, 9240, Slovenija",
+    "geocodeQuery": "Glavni trg 1A, Ljutomer, Slovenija",
+    "lat": 46.5186601,
+    "lon": 16.195816,
+    "municipality": "Ljutomer",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Logatec||Logatec, Pehačkova cesta 16": {
+    "address": "Logatec, Pehačkova cesta 16",
+    "count": 1,
+    "displayName": "16, Pehačkova cesta, Logatec, Upravna Enota Logatec, 1370, Slovenija",
+    "geocodeQuery": "Pehačkova cesta 16, Logatec, Slovenija",
+    "lat": 45.9172914,
+    "lon": 14.2115784,
+    "municipality": "Logatec",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Logatec||Logatec, Stara cesta 6": {
+    "address": "Logatec, Stara cesta 6",
+    "count": 1,
+    "displayName": "6, Stara cesta, Logatec, Upravna Enota Logatec, 1370, Slovenija",
+    "geocodeQuery": "Stara cesta 6, Logatec, Slovenija",
+    "lat": 45.9187542,
+    "lon": 14.2309649,
+    "municipality": "Logatec",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Lovrenc na Pohorju||Lovrenc na Pohorju, Ob Radolnji 47": {
+    "address": "Lovrenc na Pohorju, Ob Radolnji 47",
+    "count": 1,
+    "lat": 46.5413597,
+    "lon": 15.3885739,
+    "missingExactAddress": true,
+    "municipality": "Lovrenc na Pohorju",
+    "source": "Municipality fallback"
+  },
+  "Maribor||Maribor, Gorkega ulica 11": {
+    "address": "Maribor, Gorkega ulica 11",
+    "count": 2,
+    "displayName": "11, Gorkega ulica, Lent, Magdalena, Maribor, 2000, Slovenija",
+    "geocodeQuery": "Gorkega ulica 11, Maribor, Slovenija",
+    "lat": 46.5538811,
+    "lon": 15.6430623,
+    "municipality": "Maribor",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Maribor||Maribor, Gosposka ulica 9": {
+    "address": "Maribor, Gosposka ulica 9",
+    "count": 1,
+    "displayName": "Pekarna Center, 9, Gosposka ulica, Lent, Center, Maribor, 2000, Slovenija",
+    "geocodeQuery": "Gosposka ulica 9, Maribor, Slovenija",
+    "lat": 46.5585846,
+    "lon": 15.6463431,
+    "municipality": "Maribor",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Maribor||Maribor, Kardeljeva cesta 88": {
+    "address": "Maribor, Kardeljeva cesta 88",
+    "count": 3,
+    "displayName": "88, Kardeljeva cesta, Nova vas, Maribor, 2000, Slovenija",
+    "geocodeQuery": "Kardeljeva cesta 88, Maribor, Slovenija",
+    "lat": 46.5406018,
+    "lon": 15.6324149,
+    "municipality": "Maribor",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Maribor||Maribor, Knifičeva ulica 18": {
+    "address": "Maribor, Knifičeva ulica 18",
+    "count": 1,
+    "displayName": "18, Knifičeva ulica, Tezno, Maribor, 2000, Slovenija",
+    "geocodeQuery": "Knifičeva ulica 18, Maribor, Slovenija",
+    "lat": 46.5268056,
+    "lon": 15.6758663,
+    "municipality": "Maribor",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Maribor||Maribor, Limbuška cesta 59": {
+    "address": "Maribor, Limbuška cesta 59",
+    "count": 1,
+    "displayName": "59, Limbuška cesta, Studenci, Maribor, 2000, Slovenija",
+    "geocodeQuery": "Limbuška cesta 59, Maribor, Slovenija",
+    "lat": 46.5569295,
+    "lon": 15.6151199,
+    "municipality": "Maribor",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Maribor||Maribor, Metelkova ulica 7": {
+    "address": "Maribor, Metelkova ulica 7",
+    "count": 1,
+    "displayName": "7, Metelkova ulica, Tabor, Maribor, 2000, Slovenija",
+    "geocodeQuery": "Metelkova ulica 7, Maribor, Slovenija",
+    "lat": 46.5448247,
+    "lon": 15.6354191,
+    "municipality": "Maribor",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Maribor||Maribor, Partizanska cesta 11": {
+    "address": "Maribor, Partizanska cesta 11",
+    "count": 1,
+    "displayName": "Odvetniška Pisarna Planinšec, 11, Partizanska cesta, Lent, Center, Maribor, 2000, Slovenija",
+    "geocodeQuery": "Partizanska cesta 11, Maribor, Slovenija",
+    "lat": 46.5605718,
+    "lon": 15.6524411,
+    "municipality": "Maribor",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Maribor||Maribor, Prešernova ulica 10A": {
+    "address": "Maribor, Prešernova ulica 10A",
+    "count": 2,
+    "displayName": "10A, Prešernova ulica, Lent, Center, Maribor, 2000, Slovenija",
+    "geocodeQuery": "Prešernova ulica 10A, Maribor, Slovenija",
+    "lat": 46.5622574,
+    "lon": 15.6520092,
+    "municipality": "Maribor",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Maribor||Maribor, Prušnikova 26": {
+    "address": "Maribor, Prušnikova 26",
+    "count": 1,
+    "displayName": "26, Prušnikova ulica, Nova vas, Maribor, 2000, Slovenija",
+    "geocodeQuery": "Prušnikova 26, Maribor, Slovenija",
+    "lat": 46.5410923,
+    "lon": 15.6265751,
+    "municipality": "Maribor",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Maribor||Maribor, Prušnikova ulica 401": {
+    "address": "Maribor, Prušnikova ulica 401",
+    "count": 1,
+    "displayName": "Prušnikova ulica, Nova vas, Maribor, 2000, Slovenija",
+    "geocodeQuery": "Prušnikova ulica 401, Maribor, Slovenija",
+    "lat": 46.5402976,
+    "lon": 15.6266279,
+    "municipality": "Maribor",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Maribor||Maribor, Radvanjska cesta 43": {
+    "address": "Maribor, Radvanjska cesta 43",
+    "count": 2,
+    "displayName": "Foto studio, 43, Radvanjska cesta, Lent, Tabor, Maribor, 2000, Slovenija",
+    "geocodeQuery": "Radvanjska cesta 43, Maribor, Slovenija",
+    "lat": 46.5453265,
+    "lon": 15.633959,
+    "municipality": "Maribor",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Maribor||Maribor, Ulica Vita Kraigherja 5": {
+    "address": "Maribor, Ulica Vita Kraigherja 5",
+    "count": 1,
+    "displayName": "Alpina obutev Maribor, 5, Ulica Vita Kraigherja, Lent, Center, Maribor, 2000, Slovenija",
+    "geocodeQuery": "Ulica Vita Kraigherja 5, Maribor, Slovenija",
+    "lat": 46.5590466,
+    "lon": 15.6504455,
+    "municipality": "Maribor",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Maribor||Regentova ulica 2": {
+    "address": "Regentova ulica 2",
+    "count": 1,
+    "displayName": "2, Regentova ulica, Tabor, Maribor, 2000, Slovenija",
+    "geocodeQuery": "Regentova ulica 2, Maribor, Slovenija",
+    "lat": 46.5408963,
+    "lon": 15.6445716,
+    "municipality": "Maribor",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Markovci||Markovci 33g": {
+    "address": "Markovci 33g",
+    "count": 1,
+    "displayName": "Markovci, 2281, Slovenija",
+    "geocodeQuery": "Markovci 33g, Slovenija",
+    "lat": 46.3947708,
+    "lon": 15.9298496,
+    "municipality": "Markovci",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Medvode||Medvode, Medvoška cesta 3": {
+    "address": "Medvode, Medvoška cesta 3",
+    "count": 3,
+    "displayName": "Blagovni center Medvode, 3, Medvoška cesta, Svetje, Medvode, Preska, Medvode, Upravna Enota Ljubljana, 1215, Slovenija",
+    "geocodeQuery": "Medvoška cesta 3, Medvode, Slovenija",
+    "lat": 46.140453,
+    "lon": 14.4119628,
+    "municipality": "Medvode",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Medvode||Medvode, Seničica 3": {
+    "address": "Medvode, Seničica 3",
+    "count": 1,
+    "displayName": "3, Seničica, Preska, Medvode, Upravna Enota Ljubljana, 1215, Slovenija",
+    "geocodeQuery": "Seničica 3, Medvode, Slovenija",
+    "lat": 46.128398,
+    "lon": 14.4244193,
+    "municipality": "Medvode",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Medvode||Medvode, Topol pri Medvodah 45": {
+    "address": "Medvode, Topol pri Medvodah 45",
+    "count": 1,
+    "displayName": "45, Topol pri Medvodah, Brezovica pri Medvodah, Medvode, Upravna Enota Ljubljana, 1215, Slovenija",
+    "geocodeQuery": "Topol pri Medvodah 45, Medvode, Slovenija",
+    "lat": 46.0943985,
+    "lon": 14.3746722,
+    "municipality": "Medvode",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Medvode||Medvode, Žlebe 2C": {
+    "address": "Medvode, Žlebe 2C",
+    "count": 9,
+    "displayName": "2c, Žlebe, Kmetija Malenšek, Žlebe, Preska, Medvode, Upravna Enota Ljubljana, 1215, Slovenija",
+    "geocodeQuery": "Žlebe 2C, Medvode, Slovenija",
+    "lat": 46.1232704,
+    "lon": 14.4053253,
+    "municipality": "Medvode",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Metlika||Cesta XV. brigade 27A": {
+    "address": "Cesta XV. brigade 27A",
+    "count": 5,
+    "displayName": "Supermarket Spar Metlika, 27A, Cesta XV. brigade, Križevska vas, Metlika, 8330, Slovenija",
+    "geocodeQuery": "Cesta XV. brigade 27A, Metlika, Slovenija",
+    "lat": 45.6490319,
+    "lon": 15.3088323,
+    "municipality": "Metlika",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Miklavž na Dravskem Polju||ULICA SVOBODE 69": {
+    "address": "ULICA SVOBODE 69",
+    "count": 1,
+    "displayName": "Ulica svobode, Miklavž na Dravskem polju, 2204, Slovenija",
+    "geocodeQuery": "ULICA SVOBODE 69, Miklavž na Dravskem Polju, Slovenija",
+    "lat": 46.5066493,
+    "lon": 15.6963741,
+    "municipality": "Miklavž na Dravskem Polju",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Mozirje||Mozirje, Lepa Njiva 8": {
+    "address": "Mozirje, Lepa Njiva 8",
+    "count": 1,
+    "displayName": "Lepa Njiva, Mozirje, 3330, Slovenija",
+    "geocodeQuery": "Lepa Njiva 8, Mozirje, Slovenija",
+    "lat": 46.3608056,
+    "lon": 14.9797592,
+    "municipality": "Mozirje",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Mozirje||Mozirje, Na trgu 28": {
+    "address": "Mozirje, Na trgu 28",
+    "count": 1,
+    "displayName": "28, Na trgu, Loke pri Mozirju, Mozirje, 3330, Slovenija",
+    "geocodeQuery": "Na trgu 28, Mozirje, Slovenija",
+    "lat": 46.3396644,
+    "lon": 14.9623435,
+    "municipality": "Mozirje",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Mozirje||Mozirje, Nove Trate 4": {
+    "address": "Mozirje, Nove Trate 4",
+    "count": 1,
+    "displayName": "4, Nove Trate, Brezje, Mozirje, 3330, Slovenija",
+    "geocodeQuery": "Nove Trate 4, Mozirje, Slovenija",
+    "lat": 46.3368285,
+    "lon": 14.9594134,
+    "municipality": "Mozirje",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Mozirje||Mozirje, Šmihelska cesta 2": {
+    "address": "Mozirje, Šmihelska cesta 2",
+    "count": 1,
+    "displayName": "2, Šmihelska cesta, Brdo, Brezje, Mozirje, 3330, Slovenija",
+    "geocodeQuery": "Šmihelska cesta 2, Mozirje, Slovenija",
+    "lat": 46.3407689,
+    "lon": 14.9654361,
+    "municipality": "Mozirje",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Murska Sobota||Kocljeva ulica 3": {
+    "address": "Kocljeva ulica 3",
+    "count": 2,
+    "displayName": "1, 3, 3z, 5, Kocljeva ulica, Murska Sobota, 9000, Slovenija",
+    "geocodeQuery": "Kocljeva ulica 3, Murska Sobota, Slovenija",
+    "lat": 46.660314,
+    "lon": 16.1644427,
+    "municipality": "Murska Sobota",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Murska Sobota||Murska Sobota, Slomškova ulica 43": {
+    "address": "Murska Sobota, Slomškova ulica 43",
+    "count": 1,
+    "displayName": "43, Slomškova ulica, Murska Sobota, 9000, Slovenija",
+    "geocodeQuery": "Slomškova ulica 43, Murska Sobota, Slovenija",
+    "lat": 46.6583118,
+    "lon": 16.1644258,
+    "municipality": "Murska Sobota",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Murska Sobota||Murska Sobota, Talanyijeva ulica 1": {
+    "address": "Murska Sobota, Talanyijeva ulica 1",
+    "count": 2,
+    "displayName": "1, Talanyijeva ulica, Murska Sobota, 9000, Slovenija",
+    "geocodeQuery": "Talanyijeva ulica 1, Murska Sobota, Slovenija",
+    "lat": 46.6552009,
+    "lon": 16.1616083,
+    "municipality": "Murska Sobota",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Murska Sobota||Murska Sobota, Ulica Štefana Kuzmiča 27": {
+    "address": "Murska Sobota, Ulica Štefana Kuzmiča 27",
+    "count": 1,
+    "displayName": "27, Ulica Štefana Kuzmiča, Murska Sobota, 9000, Slovenija",
+    "geocodeQuery": "Ulica Štefana Kuzmiča 27, Murska Sobota, Slovenija",
+    "lat": 46.6570911,
+    "lon": 16.1557471,
+    "municipality": "Murska Sobota",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Nova Gorica||Gradišče nad Prvačino 83": {
+    "address": "Gradišče nad Prvačino 83",
+    "count": 1,
+    "displayName": "83, Renče, Gradišče nad Prvačino, Nova Gorica, 5292, Slovenija",
+    "geocodeQuery": "Gradišče nad Prvačino 83, Nova Gorica, Slovenija",
+    "lat": 45.8884995,
+    "lon": 13.7018027,
+    "municipality": "Nova Gorica",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Nova Gorica||Nova Gorica, Delpinova ulica 7A": {
+    "address": "Nova Gorica, Delpinova ulica 7A",
+    "count": 3,
+    "displayName": "HIT, 7a, Delpinova ulica, Cankarjeva soseska, Nova Gorica, 5000, Slovenija",
+    "geocodeQuery": "Delpinova ulica 7A, Nova Gorica, Slovenija",
+    "lat": 45.9561961,
+    "lon": 13.6452689,
+    "municipality": "Nova Gorica",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Nova Gorica||Nova Gorica, Kidričeva ulica 20": {
+    "address": "Nova Gorica, Kidričeva ulica 20",
+    "count": 1,
+    "displayName": "Poslovno-trgovski center, 20, Kidričeva ulica, Cankarjeva soseska, Nova Gorica, 5000, Slovenija",
+    "geocodeQuery": "Kidričeva ulica 20, Nova Gorica, Slovenija",
+    "lat": 45.9566618,
+    "lon": 13.6472933,
+    "municipality": "Nova Gorica",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Nova Gorica||Solkan, Ob Parku 1": {
+    "address": "Solkan, Ob Parku 1",
+    "count": 1,
+    "displayName": "1, Ob parku, Soške vile, Solkan, Nova Gorica, 5250, Slovenija",
+    "geocodeQuery": "Ob Parku 1, Solkan, Slovenija",
+    "lat": 45.9682544,
+    "lon": 13.6420512,
+    "municipality": "Nova Gorica",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Novo mesto||Novo mesto, Novi trg 9": {
+    "address": "Novo mesto, Novi trg 9",
+    "count": 1,
+    "displayName": "Novi trg, Drska, Kandija, Novo mesto, 8000, Slovenija",
+    "geocodeQuery": "Novi trg 9, Novo mesto, Slovenija",
+    "lat": 45.8049605,
+    "lon": 15.1662205,
+    "municipality": "Novo mesto",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Novo mesto||Rozmanova ulica 5": {
+    "address": "Rozmanova ulica 5",
+    "count": 6,
+    "displayName": "5, Rozmanova ulica, Drska, Kandija, Novo mesto, 8000, Slovenija",
+    "geocodeQuery": "Rozmanova ulica 5, Novo mesto, Slovenija",
+    "lat": 45.8040743,
+    "lon": 15.1689125,
+    "municipality": "Novo mesto",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ormož||Ivanjkovci, Stanovno 3": {
+    "address": "Ivanjkovci, Stanovno 3",
+    "count": 1,
+    "displayName": "3, Stanovno, Ivanjkovci, Ormož, 2259, Slovenija",
+    "geocodeQuery": "Stanovno 3, Ivanjkovci, Slovenija",
+    "lat": 46.4557573,
+    "lon": 16.1473167,
+    "municipality": "Ormož",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ormož||Ormož, Ilirska ulica 3": {
+    "address": "Ormož, Ilirska ulica 3",
+    "count": 1,
+    "displayName": "3, Ilirska ulica, Ormož, 2270, Slovenija",
+    "geocodeQuery": "Ilirska ulica 3, Ormož, Slovenija",
+    "lat": 46.4064372,
+    "lon": 16.1497733,
+    "municipality": "Ormož",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Piran||Lucija, Obala 114": {
+    "address": "Lucija, Obala 114",
+    "count": 1,
+    "displayName": "TPspC, 114, Obala, Lucija, Lucija / Lucia (naselje), Seča, Piran, Upravna enota Piran, 6320, Slovenija",
+    "geocodeQuery": "Obala 114, Lucija, Slovenija",
+    "lat": 45.5030745,
+    "lon": 13.6034183,
+    "municipality": "Piran",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Postojna||Pod Jelovico 3": {
+    "address": "Pod Jelovico 3",
+    "count": 1,
+    "displayName": "3, Pod Jelovico, Kremenca, Stara vas, Postojna, 6230, Slovenija",
+    "geocodeQuery": "Pod Jelovico 3, Postojna, Slovenija",
+    "lat": 45.7636835,
+    "lon": 14.2147744,
+    "municipality": "Postojna",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Postojna||Postojna, Prešernova ulica 2": {
+    "address": "Postojna, Prešernova ulica 2",
+    "count": 2,
+    "lat": 45.7872735,
+    "lon": 14.1593063,
+    "missingExactAddress": true,
+    "municipality": "Postojna",
+    "source": "Municipality fallback"
+  },
+  "Prebold||Prebold, Na zelenici 17": {
+    "address": "Prebold, Na zelenici 17",
+    "count": 1,
+    "displayName": "17, Na zelenici, Dolenja vas, Prebold, 3312, Slovenija",
+    "geocodeQuery": "Na zelenici 17, Prebold, Slovenija",
+    "lat": 46.2373772,
+    "lon": 15.0910734,
+    "municipality": "Prebold",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Preddvor||Preddvor, Bašelj 65A": {
+    "address": "Preddvor, Bašelj 65A",
+    "count": 1,
+    "displayName": "65a, Bašelj, Laško, Bašelj, Preddvor, 4205, Slovenija",
+    "geocodeQuery": "Bašelj 65A, Preddvor, Slovenija",
+    "lat": 46.3137204,
+    "lon": 14.4054145,
+    "municipality": "Preddvor",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ptuj||Ptuj, Mestni trg 4": {
+    "address": "Ptuj, Mestni trg 4",
+    "count": 1,
+    "displayName": "Metzler Haus, 4, Mestni trg, Center, Ptuj, 2250, Slovenija",
+    "geocodeQuery": "Mestni trg 4, Ptuj, Slovenija",
+    "lat": 46.4199595,
+    "lon": 15.8718525,
+    "municipality": "Ptuj",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ptuj||Ptuj, Slomškova ulica 6": {
+    "address": "Ptuj, Slomškova ulica 6",
+    "count": 1,
+    "displayName": "6, Slomškova ulica, Center, Ptuj, 2250, Slovenija",
+    "geocodeQuery": "Slomškova ulica 6, Ptuj, Slovenija",
+    "lat": 46.4217807,
+    "lon": 15.8726226,
+    "municipality": "Ptuj",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ptuj||Ptuj, Vodnikova ulica 2": {
+    "address": "Ptuj, Vodnikova ulica 2",
+    "count": 1,
+    "displayName": "Hauptpost, 2, Vodnikova ulica, Center, Ptuj, 2250, Slovenija",
+    "geocodeQuery": "Vodnikova ulica 2, Ptuj, Slovenija",
+    "lat": 46.4187463,
+    "lon": 15.8727769,
+    "municipality": "Ptuj",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ptuj||Trstenjakova ulica 7": {
+    "address": "Trstenjakova ulica 7",
+    "count": 1,
+    "displayName": "7, Trstenjakova ulica, Center, Ptuj, 2250, Slovenija",
+    "geocodeQuery": "Trstenjakova ulica 7, Ptuj, Slovenija",
+    "lat": 46.4208845,
+    "lon": 15.8740375,
+    "municipality": "Ptuj",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Puconci||Bodonci, Strukovci 7": {
+    "address": "Bodonci, Strukovci 7",
+    "count": 1,
+    "displayName": "7, Strukovci, Puconci, 9265, Slovenija",
+    "geocodeQuery": "Strukovci 7, Bodonci, Slovenija",
+    "lat": 46.7038635,
+    "lon": 16.0676719,
+    "municipality": "Puconci",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Radeče||Ulica Milana Majcna 1": {
+    "address": "Ulica Milana Majcna 1",
+    "count": 1,
+    "displayName": "Ulica Milana Majcna, Prnovše, Radeče, 1432, Slovenija",
+    "geocodeQuery": "Ulica Milana Majcna 1, Radeče, Slovenija",
+    "lat": 46.0648496,
+    "lon": 15.1840441,
+    "municipality": "Radeče",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Radovljica||Brezje, Dobro polje 14": {
+    "address": "Brezje, Dobro polje 14",
+    "count": 1,
+    "displayName": "14, Dobro Polje, Mišače, Brezje, Radovljica, 4243, Slovenija",
+    "geocodeQuery": "Dobro polje 14, Brezje, Slovenija",
+    "lat": 46.3209775,
+    "lon": 14.222675,
+    "municipality": "Radovljica",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Radovljica||Radovljica, Kranjska cesta 4": {
+    "address": "Radovljica, Kranjska cesta 4",
+    "count": 1,
+    "displayName": "Waldorfska šola, 4, Kranjska cesta, Radovljica, 4240, Slovenija",
+    "geocodeQuery": "Kranjska cesta 4, Radovljica, Slovenija",
+    "lat": 46.3421571,
+    "lon": 14.1730922,
+    "municipality": "Radovljica",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ravne na Koroškem||Ravne na Koroškem, Dobja vas 253": {
+    "address": "Ravne na Koroškem, Dobja vas 253",
+    "count": 1,
+    "displayName": "253, Dobja vas, Ravne na Koroškem, 2390, Slovenija",
+    "geocodeQuery": "Dobja vas 253, Ravne na Koroškem, Slovenija",
+    "lat": 46.5463953,
+    "lon": 14.9425735,
+    "municipality": "Ravne na Koroškem",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ravne na Koroškem||Ravne na Koroškem, Partizanska cesta 2": {
+    "address": "Ravne na Koroškem, Partizanska cesta 2",
+    "count": 1,
+    "displayName": "Partizanska cesta, Ravne na Koroškem, 2390, Slovenija",
+    "geocodeQuery": "Partizanska cesta 2, Ravne na Koroškem, Slovenija",
+    "lat": 46.5433064,
+    "lon": 14.9617801,
+    "municipality": "Ravne na Koroškem",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ravne na Koroškem||Ravne na Koroškem, Čečovje 6": {
+    "address": "Ravne na Koroškem, Čečovje 6",
+    "count": 1,
+    "displayName": "6, Čečovje, Ravne na Koroškem, 2390, Slovenija",
+    "geocodeQuery": "Čečovje 6, Ravne na Koroškem, Slovenija",
+    "lat": 46.5419017,
+    "lon": 14.9651424,
+    "municipality": "Ravne na Koroškem",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Rače - Fram||Ljubljanska cesta 9": {
+    "address": "Ljubljanska cesta 9",
+    "count": 1,
+    "displayName": "9, Ljubljanska cesta, Rače, Rače-Fram, 2327, Slovenija",
+    "geocodeQuery": "Ljubljanska cesta 9, Rače - Fram, Slovenija",
+    "lat": 46.4534669,
+    "lon": 15.6758607,
+    "municipality": "Rače - Fram",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Rače - Fram||Mariborska cesta 38": {
+    "address": "Mariborska cesta 38",
+    "count": 1,
+    "displayName": "38, Mariborska cesta, Rače, Rače-Fram, 2327, Slovenija",
+    "geocodeQuery": "Mariborska cesta 38, Rače - Fram, Slovenija",
+    "lat": 46.4582959,
+    "lon": 15.6749025,
+    "municipality": "Rače - Fram",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Renče-Vogrsko||Volčja Draga, Bukovica 96B": {
+    "address": "Volčja Draga, Bukovica 96B",
+    "count": 1,
+    "displayName": "96b, Volčja Draga, Bukovica, Renče-Vogrsko, 5293, Slovenija",
+    "geocodeQuery": "Bukovica 96B, Volčja Draga, Slovenija",
+    "lat": 45.8980955,
+    "lon": 13.6560843,
+    "municipality": "Renče-Vogrsko",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ribnica||Ribnica, Zapotok 32": {
+    "address": "Ribnica, Zapotok 32",
+    "count": 2,
+    "displayName": "32, Zapotok, Ribnica, Sodražica, 1310, Slovenija",
+    "geocodeQuery": "Zapotok 32, Ribnica, Slovenija",
+    "lat": 45.7622442,
+    "lon": 14.6780868,
+    "municipality": "Ribnica",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Rogaška Slatina||Gubčeva ulica 1": {
+    "address": "Gubčeva ulica 1",
+    "count": 1,
+    "displayName": "1, Gubčeva ulica, Rogaška Slatina, 3250, Slovenija",
+    "geocodeQuery": "Gubčeva ulica 1, Rogaška Slatina, Slovenija",
+    "lat": 46.2411181,
+    "lon": 15.6232746,
+    "municipality": "Rogaška Slatina",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Rogaška Slatina||Rogaška Slatina, Levstikova ulica 1": {
+    "address": "Rogaška Slatina, Levstikova ulica 1",
+    "count": 1,
+    "displayName": "1, Levstikova ulica, Rogaška Slatina, 3250, Slovenija",
+    "geocodeQuery": "Levstikova ulica 1, Rogaška Slatina, Slovenija",
+    "lat": 46.2258722,
+    "lon": 15.6382818,
+    "municipality": "Rogaška Slatina",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Ruše||Ruše, Trg vstaje 10": {
+    "address": "Ruše, Trg vstaje 10",
+    "count": 1,
+    "displayName": "10, Trg vstaje, Ruše, 2342, Slovenija",
+    "geocodeQuery": "Trg vstaje 10, Ruše, Slovenija",
+    "lat": 46.538959,
+    "lon": 15.5149271,
+    "municipality": "Ruše",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Selnica ob Dravi||Selnica ob Dravi, Ob gozdu 14": {
+    "address": "Selnica ob Dravi, Ob gozdu 14",
+    "count": 1,
+    "displayName": "14, Ob gozdu, Selnica ob Dravi, 2352, Slovenija",
+    "geocodeQuery": "Ob gozdu 14, Selnica ob Dravi, Slovenija",
+    "lat": 46.5521703,
+    "lon": 15.4852565,
+    "municipality": "Selnica ob Dravi",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Selnica ob Dravi||Selnica ob Dravi, Slovenski trg 4A": {
+    "address": "Selnica ob Dravi, Slovenski trg 4A",
+    "count": 1,
+    "displayName": "4a, Slovenski trg, Selnica ob Dravi, 2352, Slovenija",
+    "geocodeQuery": "Slovenski trg 4A, Selnica ob Dravi, Slovenija",
+    "lat": 46.5515575,
+    "lon": 15.4933813,
+    "municipality": "Selnica ob Dravi",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Sevnica||Trg svobode 9": {
+    "address": "Trg svobode 9",
+    "count": 5,
+    "displayName": "PcStudio, 9, Trg svobode, Sevnica, 8290, Slovenija",
+    "geocodeQuery": "Trg svobode 9, Sevnica, Slovenija",
+    "lat": 46.0097309,
+    "lon": 15.3029651,
+    "municipality": "Sevnica",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Sevnica||Šentjanž, Štajngrob 39": {
+    "address": "Šentjanž, Štajngrob 39",
+    "count": 1,
+    "lat": 46.0086015,
+    "lon": 15.2624607,
+    "missingExactAddress": true,
+    "municipality": "Sevnica",
+    "source": "Municipality fallback"
+  },
+  "Sežana||Sežana, Partizanska cesta 29": {
+    "address": "Sežana, Partizanska cesta 29",
+    "count": 1,
+    "displayName": "29, Partizanska cesta, Novo naselje, Sežana, Upravna enota Sežana, 6210, Slovenija",
+    "geocodeQuery": "Partizanska cesta 29, Sežana, Slovenija",
+    "lat": 45.707721,
+    "lon": 13.8705902,
+    "municipality": "Sežana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Sežana||Trg 28. avgusta 5": {
+    "address": "Trg 28. avgusta 5",
+    "count": 1,
+    "displayName": "5, Trg 28. avgusta, Novo naselje, Sežana, Upravna enota Sežana, 6210, Slovenija",
+    "geocodeQuery": "Trg 28. avgusta 5, Sežana, Slovenija",
+    "lat": 45.70901,
+    "lon": 13.8737262,
+    "municipality": "Sežana",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Slovenj Gradec||Meškova ulica 7": {
+    "address": "Meškova ulica 7",
+    "count": 1,
+    "displayName": "7, Meškova ulica, Slovenj Gradec, 2380, Slovenija",
+    "geocodeQuery": "Meškova ulica 7, Slovenj Gradec, Slovenija",
+    "lat": 46.5092861,
+    "lon": 15.0803082,
+    "municipality": "Slovenj Gradec",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Slovenska Bistrica||Pragersko, Leskovec 74C": {
+    "address": "Pragersko, Leskovec 74C",
+    "count": 1,
+    "lat": 46.4073813,
+    "lon": 15.5635933,
+    "missingExactAddress": true,
+    "municipality": "Slovenska Bistrica",
+    "source": "Municipality fallback"
+  },
+  "Slovenska Bistrica||Slovenska Bistrica, Ozka ulica 7": {
+    "address": "Slovenska Bistrica, Ozka ulica 7",
+    "count": 3,
+    "displayName": "FOTO Brbre, 7, Ozka ulica, Zagrad, Slovenska Bistrica, 2310, Slovenija",
+    "geocodeQuery": "Ozka ulica 7, Slovenska Bistrica, Slovenija",
+    "lat": 46.3930965,
+    "lon": 15.5708845,
+    "municipality": "Slovenska Bistrica",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Slovenska Bistrica||Slovenska Bistrica, Trg svobode 13": {
+    "address": "Slovenska Bistrica, Trg svobode 13",
+    "count": 1,
+    "displayName": "13, Trg svobode, Zagrad, Slovenska Bistrica, 2310, Slovenija",
+    "geocodeQuery": "Trg svobode 13, Slovenska Bistrica, Slovenija",
+    "lat": 46.3928195,
+    "lon": 15.5735311,
+    "municipality": "Slovenska Bistrica",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Slovenska Bistrica||Zgornja Polskava, Mariborska ulica 13": {
+    "address": "Zgornja Polskava, Mariborska ulica 13",
+    "count": 1,
+    "displayName": "Mariborska ulica, Zgornja Polskava, Slovenska Bistrica, 2314, Slovenija",
+    "geocodeQuery": "Mariborska ulica 13, Zgornja Polskava, Slovenija",
+    "lat": 46.4235834,
+    "lon": 15.6061902,
+    "municipality": "Slovenska Bistrica",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Slovenske Konjice||Slovenske Konjice, Delavska cesta 12": {
+    "address": "Slovenske Konjice, Delavska cesta 12",
+    "count": 1,
+    "displayName": "Mercator Tehnika, 12, Delavska cesta, Obrtna cona Konus, Zgornji Breg, Prevrat, Slovenske Konjice, 3210, Slovenija",
+    "geocodeQuery": "Delavska cesta 12, Slovenske Konjice, Slovenija",
+    "lat": 46.3372957,
+    "lon": 15.4322463,
+    "municipality": "Slovenske Konjice",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Slovenske Konjice||Slovenske Konjice, Mestni trg 16": {
+    "address": "Slovenske Konjice, Mestni trg 16",
+    "count": 1,
+    "displayName": "16, Mestni trg, Gologranc, Slovenske Konjice, 3210, Slovenija",
+    "geocodeQuery": "Mestni trg 16, Slovenske Konjice, Slovenija",
+    "lat": 46.339876,
+    "lon": 15.4277512,
+    "municipality": "Slovenske Konjice",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Sveti Jurij ob Ščavnici||Sveti Jurij ob Ščavnici, Berkovci 5A": {
+    "address": "Sveti Jurij ob Ščavnici, Berkovci 5A",
+    "count": 1,
+    "displayName": "5a, Berkovci, Sveti Jurij ob Ščavnici, Križevci, 9244, Slovenija",
+    "geocodeQuery": "Berkovci 5A, Sveti Jurij ob Ščavnici, Slovenija",
+    "lat": 46.5505766,
+    "lon": 16.0815357,
+    "municipality": "Sveti Jurij ob Ščavnici",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Tolmin||Tolmin, Ulica Petra Skalarja 8": {
+    "address": "Tolmin, Ulica Petra Skalarja 8",
+    "count": 1,
+    "displayName": "8, Ulica Petra Skalarja, Tolmin, 5220, Slovenija",
+    "geocodeQuery": "Ulica Petra Skalarja 8, Tolmin, Slovenija",
+    "lat": 46.1818368,
+    "lon": 13.7340013,
+    "municipality": "Tolmin",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Trbovlje||Obrtniška cesta 21": {
+    "address": "Obrtniška cesta 21",
+    "count": 1,
+    "displayName": "Obrtniška cesta, Trbovlje, 1420, Slovenija",
+    "geocodeQuery": "Obrtniška cesta 21, Trbovlje, Slovenija",
+    "lat": 46.1568704,
+    "lon": 15.0528995,
+    "municipality": "Trbovlje",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Trebnje||Goliev trg 16": {
+    "address": "Goliev trg 16",
+    "count": 3,
+    "displayName": "Studio Markelj, 16, Goliev trg, Trebnje, 8210, Slovenija",
+    "geocodeQuery": "Goliev trg 16, Trebnje, Slovenija",
+    "lat": 45.9075337,
+    "lon": 15.0079196,
+    "municipality": "Trebnje",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Trnovska vas||Trnovska vas 43e": {
+    "address": "Trnovska vas 43e",
+    "count": 1,
+    "displayName": "43e, Trnovska vas, Trnovski Vrh, Trnovska vas, 2254, Slovenija",
+    "geocodeQuery": "Trnovska vas 43e, Slovenija",
+    "lat": 46.5180447,
+    "lon": 15.8857404,
+    "municipality": "Trnovska vas",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Trzin||Trzin, Za hribom 28": {
+    "address": "Trzin, Za hribom 28",
+    "count": 1,
+    "displayName": "28, Za hribom, Mlake, Trzin, Upravna Enota Domžale, 1236, Slovenija",
+    "geocodeQuery": "Za hribom 28, Trzin, Slovenija",
+    "lat": 46.1332069,
+    "lon": 14.5610627,
+    "municipality": "Trzin",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Tržič||Tržič, Dolina 35": {
+    "address": "Tržič, Dolina 35",
+    "count": 1,
+    "displayName": "Dolina, Tržič, 4290, Slovenija",
+    "geocodeQuery": "Dolina 35, Tržič, Slovenija",
+    "lat": 46.392784,
+    "lon": 14.3303321,
+    "municipality": "Tržič",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Tržič||Tržič, Predilniška cesta 8": {
+    "address": "Tržič, Predilniška cesta 8",
+    "count": 1,
+    "displayName": "8, Predilniška cesta, Tržič, 4290, Slovenija",
+    "geocodeQuery": "Predilniška cesta 8, Tržič, Slovenija",
+    "lat": 46.3616349,
+    "lon": 14.3074642,
+    "municipality": "Tržič",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Turnišče||Turnišče, Renkovci 45": {
+    "address": "Turnišče, Renkovci 45",
+    "count": 1,
+    "displayName": "Foto Čiček, 45, Renkovci, Turnišče, 9224, Slovenija",
+    "geocodeQuery": "Renkovci 45, Turnišče, Slovenija",
+    "lat": 46.6353485,
+    "lon": 16.2968727,
+    "municipality": "Turnišče",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Turnišče||Ulica 4. maja 24": {
+    "address": "Ulica 4. maja 24",
+    "count": 1,
+    "displayName": "Foto video Matej Vnuk, 24, Ulica 4. maja, Nedelica, Turnišče, 9224, Slovenija",
+    "geocodeQuery": "Ulica 4. maja 24, Turnišče, Slovenija",
+    "lat": 46.6230074,
+    "lon": 16.3242396,
+    "municipality": "Turnišče",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Velenje||Kidričeva cesta 2B": {
+    "address": "Kidričeva cesta 2B",
+    "count": 1,
+    "displayName": "2b, Kidričeva cesta, Šmartno, Velenje, 3320, Slovenija",
+    "geocodeQuery": "Kidričeva cesta 2B, Velenje, Slovenija",
+    "lat": 46.3597692,
+    "lon": 15.1195779,
+    "municipality": "Velenje",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Velenje||Trg mladosti 6": {
+    "address": "Trg mladosti 6",
+    "count": 1,
+    "displayName": "Farmin, 6, Trg Mladosti, Šmartno, Velenje, 3320, Slovenija",
+    "geocodeQuery": "Trg mladosti 6, Velenje, Slovenija",
+    "lat": 46.3611428,
+    "lon": 15.1150078,
+    "municipality": "Velenje",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Velenje||Velenje, Prešernova cesta 4": {
+    "address": "Velenje, Prešernova cesta 4",
+    "count": 1,
+    "displayName": "4, Prešernova cesta, Staro Velenje, Velenje, 3320, Slovenija",
+    "geocodeQuery": "Prešernova cesta 4, Velenje, Slovenija",
+    "lat": 46.3611574,
+    "lon": 15.1176298,
+    "municipality": "Velenje",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Velenje||Velenje, Rudarska cesta 6A": {
+    "address": "Velenje, Rudarska cesta 6A",
+    "count": 1,
+    "displayName": "Upravna enota Velenje, 6a, Rudarska cesta, Staro Velenje, Velenje, 3320, Slovenija",
+    "geocodeQuery": "Rudarska cesta 6A, Velenje, Slovenija",
+    "lat": 46.3591463,
+    "lon": 15.1137317,
+    "municipality": "Velenje",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Vransko||Prapreče 15A": {
+    "address": "Prapreče 15A",
+    "count": 1,
+    "displayName": "Kos, 15a, Prapreče, Vransko, 3305, Slovenija",
+    "geocodeQuery": "Prapreče 15A, Vransko, Slovenija",
+    "lat": 46.2440091,
+    "lon": 14.9289098,
+    "municipality": "Vransko",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Vrhnika||Vrhnika, Robova cesta 6": {
+    "address": "Vrhnika, Robova cesta 6",
+    "count": 1,
+    "displayName": "6, Robova cesta, Breg, Vrhnika, Upravna Enota Vrhnika, 1360, Slovenija",
+    "geocodeQuery": "Robova cesta 6, Vrhnika, Slovenija",
+    "lat": 45.9673557,
+    "lon": 14.2975486,
+    "municipality": "Vrhnika",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Zagorje ob Savi||Mlinše 13": {
+    "address": "Mlinše 13",
+    "count": 1,
+    "displayName": "Mlinše, Zagorje ob Savi, 1411, Slovenija",
+    "geocodeQuery": "Mlinše 13, Zagorje ob Savi, Slovenija",
+    "lat": 46.1469703,
+    "lon": 14.8804064,
+    "municipality": "Zagorje ob Savi",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Zagorje ob Savi||Selo pri Zagorju 10": {
+    "address": "Selo pri Zagorju 10",
+    "count": 1,
+    "displayName": "10, Selo pri Zagorju, Javor, Zagorje ob Savi, 1410, Slovenija",
+    "geocodeQuery": "Selo pri Zagorju 10, Zagorje ob Savi, Slovenija",
+    "lat": 46.1319106,
+    "lon": 15.0041319,
+    "municipality": "Zagorje ob Savi",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Zagorje ob Savi||Zagorje ob Savi, Ulica talcev 4A": {
+    "address": "Zagorje ob Savi, Ulica talcev 4A",
+    "count": 1,
+    "displayName": "Zavod za zdravstveno zavarovanje, izpostava Zagorje, 4a, Ulica talcev, Javor, Zagorje ob Savi, 1410, Slovenija",
+    "geocodeQuery": "Ulica talcev 4A, Zagorje ob Savi, Slovenija",
+    "lat": 46.1338629,
+    "lon": 14.996355,
+    "municipality": "Zagorje ob Savi",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Črenšovci||Gornja Bistrica 160": {
+    "address": "Gornja Bistrica 160",
+    "count": 1,
+    "displayName": "160, Gornja Bistrica, Črenšovci, 9232, Slovenija",
+    "geocodeQuery": "Gornja Bistrica 160, Črenšovci, Slovenija",
+    "lat": 46.5568537,
+    "lon": 16.2685655,
+    "municipality": "Črenšovci",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Črenšovci||Ulica Prekmurske čete 20": {
+    "address": "Ulica Prekmurske čete 20",
+    "count": 2,
+    "displayName": "20, Ulica Prekmurske čete, Žižki, Črenšovci, 9232, Slovenija",
+    "geocodeQuery": "Ulica Prekmurske čete 20, Črenšovci, Slovenija",
+    "lat": 46.5692455,
+    "lon": 16.2932438,
+    "municipality": "Črenšovci",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Črnomelj||Zadružna cesta 33": {
+    "address": "Zadružna cesta 33",
+    "count": 1,
+    "displayName": "Lekarna Vrščaj, 33, Zadružna cesta, Črnomelj, 8340, Slovenija",
+    "geocodeQuery": "Zadružna cesta 33, Črnomelj, Slovenija",
+    "lat": 45.5790721,
+    "lon": 15.1950103,
+    "municipality": "Črnomelj",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Črnomelj||Črnomelj, Belokranjska cesta 36": {
+    "address": "Črnomelj, Belokranjska cesta 36",
+    "count": 1,
+    "displayName": "Belokranjska cesta, Črnomelj, 8340, Slovenija",
+    "geocodeQuery": "Belokranjska cesta 36, Črnomelj, Slovenija",
+    "lat": 45.5798481,
+    "lon": 15.1954579,
+    "municipality": "Črnomelj",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Šempeter-Vrtojba||Šempeter pri Gorici, Cesta Prekomorskih brigad 20": {
+    "address": "Šempeter pri Gorici, Cesta Prekomorskih brigad 20",
+    "count": 2,
+    "displayName": "20, Cesta Prekomorskih brigad, Podmark, Venuti, Šempeter pri Gorici, Šempeter-Vrtojba, 5290, Slovenija",
+    "geocodeQuery": "Cesta Prekomorskih brigad 20, Šempeter pri Gorici, Slovenija",
+    "lat": 45.9311105,
+    "lon": 13.6393579,
+    "municipality": "Šempeter-Vrtojba",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Šentilj||Šentilj v Slov. goricah, Pod hribom 8": {
+    "address": "Šentilj v Slov. goricah, Pod hribom 8",
+    "count": 2,
+    "displayName": "Pod hribom, Šentilj v Slovenskih Goricah, Šentilj, 2212, Slovenija",
+    "geocodeQuery": "Pod hribom 8, Šentilj v Slov. goricah, Slovenija",
+    "lat": 46.6797821,
+    "lon": 15.6546159,
+    "municipality": "Šentilj",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Šentjernej||Šentjernej, Cesta oktobrskih žrtev 2": {
+    "address": "Šentjernej, Cesta oktobrskih žrtev 2",
+    "count": 1,
+    "displayName": "MEGAfoto center za fotografijo in mobilno telefonijo, 2, Cesta oktobrskih žrtev, Šentjernej, 8310, Slovenija",
+    "geocodeQuery": "Cesta oktobrskih žrtev 2, Šentjernej, Slovenija",
+    "lat": 45.8427554,
+    "lon": 15.3379421,
+    "municipality": "Šentjernej",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Šentjur||Drofenikova ulica 16": {
+    "address": "Drofenikova ulica 16",
+    "count": 1,
+    "displayName": "Tržnica Šentjur, 16, Drofenikova ulica, Hruševec, Šentjur, 3230, Slovenija",
+    "geocodeQuery": "Drofenikova ulica 16, Šentjur, Slovenija",
+    "lat": 46.2152574,
+    "lon": 15.3927518,
+    "municipality": "Šentjur",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Šentjur||Ponikva, Uniše 9A": {
+    "address": "Ponikva, Uniše 9A",
+    "count": 1,
+    "lat": 46.1890805,
+    "lon": 15.4060254,
+    "missingExactAddress": true,
+    "municipality": "Šentjur",
+    "source": "Municipality fallback"
+  },
+  "Šentjur||Šentjur, Cesta Kozjanskega odreda 16": {
+    "address": "Šentjur, Cesta Kozjanskega odreda 16",
+    "count": 1,
+    "displayName": "16, Cesta Kozjanskega odreda, Nova vas, Šentjur, 3230, Slovenija",
+    "geocodeQuery": "Cesta Kozjanskega odreda 16, Šentjur, Slovenija",
+    "lat": 46.2139313,
+    "lon": 15.401398,
+    "municipality": "Šentjur",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Škofja Loka||Škofja Loka, Frankovo naselje 72": {
+    "address": "Škofja Loka, Frankovo naselje 72",
+    "count": 1,
+    "displayName": "72, Frankovo naselje, Trata, Stari Dvor, Grenc, Škofja Loka, 4220, Slovenija",
+    "geocodeQuery": "Frankovo naselje 72, Škofja Loka, Slovenija",
+    "lat": 46.1708157,
+    "lon": 14.3306385,
+    "municipality": "Škofja Loka",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Škofja Loka||Škofja Loka, Kapucinski trg 22": {
+    "address": "Škofja Loka, Kapucinski trg 22",
+    "count": 1,
+    "displayName": "Kapucinski trg, Puštal, Škofja Loka, 4220, Slovenija",
+    "geocodeQuery": "Kapucinski trg 22, Škofja Loka, Slovenija",
+    "lat": 46.1675646,
+    "lon": 14.3096403,
+    "municipality": "Škofja Loka",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Škofja Loka||Škofja Loka, Mestni trg 30": {
+    "address": "Škofja Loka, Mestni trg 30",
+    "count": 1,
+    "displayName": "30, Mestni trg, Puštal, Škofja Loka, 4220, Slovenija",
+    "geocodeQuery": "Mestni trg 30, Škofja Loka, Slovenija",
+    "lat": 46.1646602,
+    "lon": 14.3064977,
+    "municipality": "Škofja Loka",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Škofja Loka||Škofja Loka, Spodnji trg 19": {
+    "address": "Škofja Loka, Spodnji trg 19",
+    "count": 2,
+    "displayName": "19, Spodnji trg, Puštal, Škofja Loka, 4220, Slovenija",
+    "geocodeQuery": "Spodnji trg 19, Škofja Loka, Slovenija",
+    "lat": 46.164116,
+    "lon": 14.3085118,
+    "municipality": "Škofja Loka",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Šmarje pri Jelšah||Šmarje pri Jelšah, Aškerčev trg 1": {
+    "address": "Šmarje pri Jelšah, Aškerčev trg 1",
+    "count": 1,
+    "displayName": "Foto-video Blisk, 1, Aškerčev trg, Predenca, Šmarje pri Jelšah, 3240, Slovenija",
+    "geocodeQuery": "Aškerčev trg 1, Šmarje pri Jelšah, Slovenija",
+    "lat": 46.2288364,
+    "lon": 15.5187021,
+    "municipality": "Šmarje pri Jelšah",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Šmarje pri Jelšah||Šmarje pri Jelšah, Ješovec pri Šmarju 5": {
+    "address": "Šmarje pri Jelšah, Ješovec pri Šmarju 5",
+    "count": 1,
+    "displayName": "5, Ločnec, Ješovec pri Šmarju, Šmarje pri Jelšah, 3264, Slovenija",
+    "geocodeQuery": "Ješovec pri Šmarju 5, Šmarje pri Jelšah, Slovenija",
+    "lat": 46.1915459,
+    "lon": 15.5154768,
+    "municipality": "Šmarje pri Jelšah",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Šoštanj||Šoštanj, Prešernov trg 9": {
+    "address": "Šoštanj, Prešernov trg 9",
+    "count": 1,
+    "displayName": "Prešernov trg, Lokovica, Šoštanj, 3325, Slovenija",
+    "geocodeQuery": "Prešernov trg 9, Šoštanj, Slovenija",
+    "lat": 46.376866,
+    "lon": 15.0462541,
+    "municipality": "Šoštanj",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Žalec||Šempeter v Savinj. Dolini, Tovarniška cesta 23": {
+    "address": "Šempeter v Savinj. Dolini, Tovarniška cesta 23",
+    "count": 1,
+    "displayName": "Aero, 23, Tovarniška cesta, Šempeter v Savinjski dolini, Žalec, 3311, Slovenija",
+    "geocodeQuery": "Tovarniška cesta 23, Šempeter v Savinj. Dolini, Slovenija",
+    "lat": 46.2559415,
+    "lon": 15.1097679,
+    "municipality": "Žalec",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Žalec||Žalec, Prešernova ulica 4": {
+    "address": "Žalec, Prešernova ulica 4",
+    "count": 1,
+    "displayName": "Prešernova ulica, Žalec, 3319, Slovenija",
+    "geocodeQuery": "Prešernova ulica 4, Žalec, Slovenija",
+    "lat": 46.251691,
+    "lon": 15.1621508,
+    "municipality": "Žalec",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Žiri||Žiri, Jobstova cesta 19": {
+    "address": "Žiri, Jobstova cesta 19",
+    "count": 1,
+    "displayName": "19, Jobstova cesta, Rovt, Žiri, 4226, Slovenija",
+    "geocodeQuery": "Jobstova cesta 19, Žiri, Slovenija",
+    "lat": 46.0457023,
+    "lon": 14.1096534,
+    "municipality": "Žiri",
+    "source": "Nominatim/OpenStreetMap"
+  },
+  "Žužemberk||Dvor 12B": {
+    "address": "Dvor 12B",
+    "count": 1,
+    "displayName": "12b, Veliki Lipovec, Dvor, Žužemberk, 8361, Slovenija",
+    "geocodeQuery": "Dvor 12B, Žužemberk, Slovenija",
+    "lat": 45.8146437,
+    "lon": 15.0456185,
+    "municipality": "Žužemberk",
+    "source": "Nominatim/OpenStreetMap"
+  }
+}

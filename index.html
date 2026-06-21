@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>eFotograf lokacije</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Prikaz je ustvarjen na podlagi excel datoteke</p>
+          <h1>eFotograf lokacije</h1>
+        </div>
+        <div class="stats" aria-live="polite">
+          <span><strong id="visibleCount">0</strong> prikazanih</span>
+          <span><strong id="totalCount">0</strong> skupno</span>
+          <span><strong id="locationCount">0</strong> različnih lokacij</span>
+          <span><strong id="municipalityCount">0</strong> občin</span>
+        </div>
+      </header>
+
+      <section class="controls" aria-label="Filters">
+        <label class="search-box">
+          <span>Išči</span>
+          <input id="searchInput" type="search" placeholder="Ime, podjetje, naslov..." autocomplete="off" />
+        </label>
+        <label class="select-box">
+          <span>Občina</span>
+          <select id="municipalitySelect">
+            <option value="">Vse občine</option>
+          </select>
+        </label>
+        <button id="clearButton" class="icon-button" type="button" title="Clear filters" aria-label="Clear filters">
+          ×
+        </button>
+        <button id="fitButton" class="text-button" type="button">Resetiraj karto</button>
+      </section>
+
+      <main class="workspace">
+        <section class="map-panel" aria-label="Map">
+          <div id="map"></div>
+          <div id="status" class="status">Nalagam...</div>
+        </section>
+
+        <aside class="sidebar" aria-label="Photographer list">
+          <div class="sidebar-head">
+            <h2>Ponudniki</h2>
+            <button id="activeMunicipality" class="scope-button" type="button" title="Prikaži vse ponudnike">
+              All areas
+            </button>
+          </div>
+          <div id="resultList" class="result-list"></div>
+        </aside>
+      </main>
+    </div>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    ></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
